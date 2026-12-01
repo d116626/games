@@ -28,6 +28,14 @@ SOURCE_URLS: dict[str, str] = {
     "powerpyx/ultimate-edition.md": PYX + "gta-6-how-to-get-ultimate-edition-rewards/",
     "powerpyx/personal-car.md": PYX + "gta-6-how-to-get-new-personal-car/",
     "powerpyx/summon-vehicles.md": PYX + "gta-6-how-to-summon-vehicles/",
+    # IGN e Polygon: só para conferir nomes e ordem (o Polygon segue a tela "Story Recap" do jogo)
+    "ign/walkthrough.md": "https://ign.com/wikis/gta-6/Walkthrough",
+    "ign/chapter-1.md": "https://ign.com/wikis/gta-6/Chapter_1_Walkthrough_and_Guide",
+    "ign/chapter-2.md": "https://ign.com/wikis/gta-6/Chapter_2_Walkthrough_and_Guide",
+    "ign/chapter-3.md": "https://ign.com/wikis/gta-6/Chapter_3_Walkthrough_and_Guide",
+    "ign/chapter-4.md": "https://ign.com/wikis/gta-6/Chapter_4_Walkthrough_and_Guide",
+    "ign/chapter-5.md": "https://ign.com/wikis/gta-6/Chapter_5_Walkthrough_and_Guide",
+    "polygon/all-missions.md": "https://polygon.com/gta-6-mission-chapter-list-how-many",
     # GTABase
     "gtabase/trophies.md": GTABASE + "articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
     "gtabase/100-checklist.md": GTABASE + "articles/gta-6/gta-6-100-completion-guide-interactive-checklist",
@@ -54,6 +62,8 @@ PSN_TROPHIES_URL = "https://psnprofiles.com/trophies/43531-grand-theft-auto-vi"
 # Referências mostradas na seção "Fontes" do guia.
 SOURCES: list[Source] = [
     Source(title="GTA 6 Story Missions Guide & Walkthrough (GTABase)", url=GTABASE_MISSIONS_URL, note="main source: the 122 story entries in order, with a line, the protagonist and the walkthroughs"),
+    Source(title="GTA 6 Chapter 1 to 5 Walkthroughs (IGN)", url="https://ign.com/wikis/gta-6/Walkthrough", note="mission names and order, used to cross-check GTABase"),
+    Source(title="All main story missions in GTA 6 (Polygon)", url="https://polygon.com/gta-6-mission-chapter-list-how-many", note="the game's Story Recap list, used to cross-check names and order"),
     Source(title="GTA 6 Full Walkthrough - All Missions (PowerPyx)", url=PYX + "gta-6-full-walkthrough-all-missions/", note="heists, Jason-only and Lucia-only missions, start locations, requirements, rewards"),
     Source(title="GTA 6 Trophy Guide & Roadmap (PowerPyx)", url=PYX + "gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", note="game facts, trophy roadmap, what unlocks when"),
     Source(title="GTA 6 Money Guide, Fast Travel and Switch Characters (PowerPyx)", url=PYX + "gta-6-money-guide-how-to-get-money-fast/", note="what each chapter opens"),

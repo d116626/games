@@ -9,6 +9,7 @@ export function Overview() {
         const mains = missions.filter((m) => m.chapter === ch.n && m.kind === "main");
         const first = mains[0]?.n;
         const last = mains.at(-1)?.n;
+        const ponr = missions.find((m) => m.chapter === ch.n && m.ponr);
         return (
           <li key={ch.n} className="grid gap-x-8 gap-y-3 border-t border-border py-6 md:grid-cols-[13rem_1fr]">
             <div>
@@ -34,6 +35,15 @@ export function Overview() {
                       {u}
                     </Tag>
                   ))}
+                </p>
+              )}
+              {ponr && (
+                <p className="text-[0.95rem]">
+                  <span className="label mr-2 text-(--pink)">Point of no return</span>
+                  <a href={`#mission-${ponr.id}`} className="font-semibold underline underline-offset-4 hover:text-(--pink)">
+                    {ponr.name}
+                  </a>
+                  <span className="text-muted-foreground"> · {ponr.ponr}</span>
                 </p>
               )}
               {ch.side && ch.side.length > 0 && (

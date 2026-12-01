@@ -10,7 +10,7 @@ import { useLocalSet } from "@/lib/local-store";
 import { cn } from "@/lib/utils";
 
 const mains = missions.filter((m) => m.kind === "main");
-const hasDetails = (m: Mission) => m.detailed || m.notes.length > 0 || !!(m.giver || m.location || m.requirement || m.reward);
+const hasDetails = (m: Mission) => m.detailed || m.notes.length > 0 || !!(m.giver || m.location || m.requirement || m.reward || m.ponr || m.aka?.length);
 
 function Check_({ done, name, onToggle }: { done: boolean; name: string; onToggle: () => void }) {
   return (
@@ -39,6 +39,18 @@ function Details({ m }: { m: Mission }) {
   ].filter((f): f is [string, string] => !!f[1]);
   return (
     <div className="space-y-3 pb-4 pl-10 text-sm sm:pl-[4.25rem]">
+      {m.ponr && (
+        <p className="border-l-2 border-(--pink) pl-3">
+          <span className="label mr-2 text-(--pink)">Point of no return</span>
+          {m.ponr}
+        </p>
+      )}
+      {m.aka && m.aka.length > 0 && (
+        <p>
+          <span className="label mr-2">Also called</span>
+          {m.aka.join(" · ")}
+        </p>
+      )}
       {facts.length > 0 && (
         <dl className="grid gap-x-6 gap-y-1.5 sm:grid-cols-2">
           {facts.map(([k, v]) => (
@@ -98,7 +110,7 @@ function Row({
   const main = m.kind === "main";
   const expandable = hasDetails(m);
   // "Jason only"/"Lucia only" já aparece nos retratos
-  const tags = [...(m.kind === "missable" && !m.tags.includes("Missable") ? ["Missable"] : []), ...m.tags].filter((t) => t !== "Jason only" && t !== "Lucia only");
+  const tags = [...(m.ponr ? ["Point of no return"] : []), ...(m.kind === "missable" && !m.tags.includes("Missable") ? ["Missable"] : []), ...m.tags].filter((t) => t !== "Jason only" && t !== "Lucia only");
   return (
     <li id={`mission-${m.id}`} className={cn("scroll-mt-40 border-t border-border transition-colors duration-500 first:border-t-0", flash && "bg-(--pink)/20", !main && "bg-foreground/[0.03]")}>
       <div className={cn("flex items-start gap-3 py-3", done && "opacity-55", !main && "pl-3 sm:pl-6")}>
@@ -114,7 +126,7 @@ function Row({
               <h4 className={cn("font-display leading-tight", main ? "text-xl" : "text-lg", done && "line-through")}>{m.name}</h4>
             )}
             {tags.map((t) => (
-              <Tag key={t} tone={t === "Missable" || t === "Time-sensitive" ? "orange" : "dim"}>
+              <Tag key={t} tone={t === "Point of no return" ? "pink" : t === "Missable" || t === "Time-sensitive" ? "orange" : "dim"}>
                 {t}
               </Tag>
             ))}

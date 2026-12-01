@@ -42,6 +42,8 @@ class Mission(CamelModel):
     reward: str | None = None
     objectives: list[str] = []
     notes: list[str] = []  # trechos das fontes sobre opcionais, perdíveis e segredos
+    aka: list[str] = []  # outros nomes da missão (rótulo do mapa, nome antigo) para achá-la pelo nome que o jogador vê
+    ponr: str | None = None  # "point of no return": o que acontece quando a missão começa (selo do GTABase)
     arc: str | None = None  # heist ao qual a missão pertence
     tags: list[str] = []  # só Jason, só Lucia, só à noite, prazo...
     sources: list[Literal["gtabase", "powerpyx"]]

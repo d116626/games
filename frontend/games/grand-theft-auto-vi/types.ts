@@ -38,6 +38,10 @@ export type Mission = {
   reward?: string;
   objectives: string[];
   notes: string[];
+  /** Outros nomes da missão (rótulo do mapa, nome antigo). */
+  aka?: string[];
+  /** "Point of no return": o que acontece quando a missão começa. */
+  ponr?: string;
   arc?: string;
   tags: string[];
   sources: ("gtabase" | "powerpyx")[];

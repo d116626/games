@@ -9,7 +9,7 @@ export const SEARCH_ENTRIES: SearchEntry[] = [
     kind: m.kind === "main" ? "Mission" : "Optional mission",
     name: m.name,
     where: `${chapterLabel(m.chapter)}${m.n ? ` · #${m.n}` : ""}`,
-    text: [m.summary, m.giver, m.arc, m.location, ...m.objectives, ...m.notes, ...m.tags].filter(Boolean).join(" "),
+    text: [m.summary, ...(m.aka ?? []), m.giver, m.arc, m.location, ...m.objectives, ...m.notes, ...m.tags, m.ponr && "point of no return"].filter(Boolean).join(" "),
     href: `#mission-${m.id}`,
   })),
   ...trophies.trophies.map((t) => ({

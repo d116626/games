@@ -13,15 +13,15 @@ const FACTS: [string, React.ReactNode][] = [
   ],
   ["Length", "The story takes about 50 to 80 hours; the 100% checklist about 200. Both are first estimates."],
   ["World", "The state of Leonida: 5 counties, about 175 km², roughly a third of it water."],
-  ["Trophies", "55, with one Platinum. All single-player, no online or DLC trophies."],
+  ["Trophies", "55, with one Platinum. None can be missed, all are single-player, and there are no online or DLC trophies."],
   ["Saves", "15 manual slots and 1 autosave. No difficulty settings and no New Game+."],
 ];
 
 const TIPS: [string, string][] = [
-  ["Save often", "There is no mission replay. Keep a save at the start and end of every chapter."],
+  ["Save often", "There is no mission replay and the single autosave is overwritten after every mission. Use the 15 manual slots, at least at the start and end of each chapter."],
   ["Know the icons", "Pink is a main mission, black with pink letters optional, purple a side task. An hourglass means it expires."],
-  ["Do optionals as they come", "Most stay after the story, and nothing needed for 100% can be missed."],
-  ["One trophy can slip", "Lucia's meditation in Chapter 1, right after Down to Earth. Say yes to it."],
+  ["Do optionals as they come", "Eight are missable and tagged below. The rest stay after the story, and nothing needed for 100% can be missed."],
+  ["Mind the points of no return", "Four missions close a chapter for good (Tourist Trap, Checking Out, Sunset, Unfinished Business). Save and finish your side content first."],
   ["Scan from the start", "WAiNK app for vehicles (200 needed), binoculars for animals (100). Turn on all progress notifications."],
   ["Fast travel is hidden", "Call a taxi or open RydeMe, set a map marker and pay $100."],
   ["Watch your profile", "At Psycho and Irredeemable the police shoot on sight, and Irredeemable never goes away."],
@@ -64,8 +64,7 @@ export function Guide() {
         <div className="max-w-3xl">
           <h3 className="font-display text-3xl">Chapter overview</h3>
           <p className="mt-2 text-muted-foreground">
-            What happens in each chapter, what you are working towards and what opens up. The summaries come from the mission descriptions, and Chapters 4 and 5 have no walkthrough yet, so they stay short.
-          </p>
+            What happens in each chapter, what you are working towards and what opens up. The summaries come from the mission descriptions and the community guides, so they stay broad and avoid detail.</p>
         </div>
         <Overview />
       </div>
@@ -74,8 +73,8 @@ export function Guide() {
         <div className="max-w-3xl">
           <h3 className="font-display text-3xl">Story missions</h3>
           <p className="mt-2 text-muted-foreground">
-            The {MAIN_COUNT} main missions in order, from the Prologue to Chapter 5, numbered by us. Optional missions sit between them without a number. Missions can show up in a slightly
-            different order in your game, and a mission only needs its walkthrough when you click it. Tick what you have done; it is saved only in this browser.
+            The {MAIN_COUNT} main missions in order, numbered by us. Optional missions sit without a number right before the mission they lead into. The game is not strictly linear, so your order
+            can differ a little, and a mission can show another name on the map: open one to see its other names, or search for the name you see. Tick what you have done; it is saved only in this browser.
           </p>
         </div>
         <Story />

@@ -18,7 +18,7 @@
         "Meditation"
       ],
       "side": [
-        "Kirk and the Skunk Ape, at night only",
+        "Kenton's dives, Cal's fishing and Kirk's Skunk Ape hunt (night only)",
         "Shirley's two missions, gone once Tourist Trap starts"
       ],
       "trophy": 3,
@@ -28,11 +28,12 @@
           "mission": "gone-fishing"
         },
         {
-          "text": "Money you earn in Chapter 1 is lost when the chapter ends, so do not farm it. Just follow the story."
+          "text": "Lucia's balcony meditation after Down to Earth is optional. It does not count for Positive Mental Attitude, and 15 of the 18 meditations are enough for 100%.",
+          "mission": "down-to-earth"
         },
         {
-          "text": "The one possibly missable trophy item: after Down to Earth, accept Lucia's morning meditation on the balcony. Unclear if it counts for Positive Mental Attitude, so do it.",
-          "mission": "down-to-earth"
+          "text": "Starting Tourist Trap wipes your pocket cash and the Key Lento house. Put money into Family Savings before it (at least $5,000), and do not farm cash in this chapter.",
+          "mission": "tourist-trap"
         }
       ]
     },
@@ -44,10 +45,11 @@
         "Switch between Jason and Lucia",
         "Moses buys stolen cars",
         "RydeMe fast travel",
-        "Scooter Bros app"
+        "Scooter Bros app",
+        "Garages"
       ],
       "side": [
-        "Kyle, Moses, Bret Vogel and Billy start here"
+        "Kyle, Alvan, Moses, Bret Vogel and Billy start here"
       ],
       "trophy": 4,
       "opens": [
@@ -58,6 +60,10 @@
         {
           "text": "Moses unlocks: you can sell him stolen cars without trackers, and the Scooter Bros app arrives.",
           "mission": "moses"
+        },
+        {
+          "text": "Daily Driver opens garages you can buy; the garage trophy needs the 8 purchasable ones.",
+          "mission": "daily-driver"
         },
         {
           "text": "The RydeMe app replaces the taxi for fast travel."
@@ -73,26 +79,27 @@
       "summary": "Vice City. Dre'Quan, Boobie and Lucia's mother Mia help them settle while Jason picks up work from Tyrone. They meet Raul and his crew, run jobs for him, and spend the second half preparing the Cartel Heist at Sinfrontera National Bank.",
       "goal": "Pull off the Cartel Heist.",
       "unlocks": [
+        "Snap Gun and jewelry robberies",
         "Bank jobs",
         "Key Cloner and Randy's cars",
-        "Jewelry store robberies",
         "$120,000 at the end"
       ],
       "side": [
-        "Yago's races, Andy, Yasmani, Randy, Tyrone and Dunk start here"
+        "Yago's races, Andy, Yasmani, Randy, Tyrone, Dunk and Papa Audacity start here"
       ],
       "trophy": 5,
       "opens": [
+        {
+          "text": "Yasmani's Jewelry Jobs unlock the Snap Gun and jewelry store robberies, which pay $10,000 to $25,000 each.",
+          "mission": "yasmanis-jewelry-jobs"
+        },
         {
           "text": "Credit Check unlocks bank jobs and the Dye Pack Jammer you need to fence marked bills.",
           "mission": "credit-check"
         },
         {
-          "text": "Yasmani's Jewelry Jobs open jewelry store robberies, which pay $10,000 to $25,000 each."
-        },
-        {
-          "text": "Clonin' Keys, Makin' GS unlocks the Key Cloner and Randy's Wish List of high-end cars.",
-          "mission": "clonin-keys-makin-gs"
+          "text": "Clonin' Keys, Makin' Gs unlocks the Key Cloner and Randy's wish list of high-end cars.",
+          "mission": "steal-the-zorrusso-for-randy"
         },
         {
           "text": "You receive $120,000 automatically at the end of the chapter."
@@ -101,26 +108,30 @@
     },
     {
       "n": 4,
-      "summary": "Ocean Beach. A new base, a lawyer called Abe Gonzalez and a string of jobs. The long VCIA Takedown builds up an airport heist, with Lucia working with Nate and Kordell and Jason scouting the airport. Jason also chases blackmail material, and a kidnapping involving Rafa pulls them in. It closes with Sunset and Starting From Zero.",
+      "summary": "Ocean Beach, with the Y Hotel as home base, a lawyer called Abe Gonzalez and odd jobs for Valentina, Raul and Dre'Quan. Raul's VCIA Takedown builds up an airport heist: Lucia trains with Nate and earns Kordell's trust, while Jason scouts the airport and flies a spy drone. Along the way Jason and Dre'Quan chase blackmail material, and a favour for Andrés pulls the couple into trouble involving Rafa. After the heist come Tie Up Loose Ends, Sunset and Starting From Zero.",
       "goal": "Pull off the airport heist and deal with what it leaves behind.",
       "unlocks": [
         "Large bank vaults, the fastest money"
       ],
       "side": [
-        "Eddie Acosta and Pilot Pete start here"
+        "Eddie Acosta, Pilot Pete and Shayna start here"
       ],
       "trophy": 6,
       "opens": [
         {
-          "text": "The optional mission That's Where the Money Is... unlocks large bank vault robberies, the fastest money in the game. Doing it is effectively the point of no return before the ending.",
+          "text": "The optional mission That's Where the Money Is... unlocks large bank vault robberies, the fastest money in the game.",
           "mission": "thats-where-the-money-is"
+        },
+        {
+          "text": "Bad Driver! is missable: it is gone for good once you start Power Play.",
+          "mission": "bad-driver"
         }
       ]
     },
     {
       "n": 5,
-      "summary": "The final stretch: boost a car, a new plan, a favour for Mattia, a contraband hunt with Vinny and the Operation Savage Glory shipment, then more dealings with Abe. It ends with The End of the Road.",
-      "goal": "Finish the story.",
+      "summary": "The final stretch, based at Giorgio Gallo's Tequesta Retreat: boost a car, follow a new plan, help Mattia, hunt for Giorgio's contraband with Vinny and recover a valuable shipment in Operation Savage Glory, then negotiate a legal deal with Abe. The last two missions decide the ending, one of eight, together with your Family Savings, Criminal Profile and the couple's relationship.",
+      "goal": "Finish the story and pick your ending.",
       "unlocks": [
         "Free-roam after the credits",
         "The 100% checklist"
@@ -129,7 +140,12 @@
       "trophy": 7,
       "opens": [
         {
-          "text": "The last chapter. After the story you go back to free-roam and the 100% Completion checklist becomes visible under Progress > Stats."
+          "text": "After the credits you go back to free-roam and the 100% Completion checklist becomes visible under Progress > Stats.",
+          "mission": "the-end-of-the-road"
+        },
+        {
+          "text": "For the best ending you need the couple's relationship at Hot Together, $2,000,000 in Family Savings and clean Criminal Profiles.",
+          "mission": "protective-custody"
         }
       ]
     }
@@ -147,7 +163,6 @@
       "summary": "Lucia meets with a prison counselor to talk about her arrest and her chances of early release.",
       "giver": "Lucia Caminos",
       "location": "Hamlet Prison",
-      "requirement": "None, start the game",
       "objectives": [
         "Talk to Your Cellmates",
         "Follow the Prison Guard",
@@ -156,6 +171,7 @@
         "Return to the Coffee Shop"
       ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase",
@@ -177,19 +193,21 @@
       "summary": "A smuggling run with Cal and Donnie goes wrong, and Jason has to head into Kingfishers territory in Pelican Valley.",
       "giver": "Cal Hampton",
       "location": "Mariana County",
-      "requirement": "starts immediately after Prologue",
-      "reward": "Jason’s House in Key Lento",
+      "reward": "$100–$220 (depends on how the mission goes)",
       "objectives": [
         "Follow the Plane and Collect the Packages",
         "Watch the Deal in the Swamp",
         "Search the Camp for Donnie",
         "Get into the Shack and Untie Donnie",
         "Head to the Plane",
-        "Escape in the Sea Plane"
+        "Escape in the Sea Plane",
+        "Drive Cal Home",
+        "Go to Your First House"
       ],
       "notes": [
         "This optional, missable task boosts your Professional reputation."
       ],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase",
@@ -219,6 +237,9 @@
         "Survive the Kingfishers Ambush"
       ],
       "notes": [],
+      "aka": [
+        "Pick Up Another Gun"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -241,16 +262,20 @@
       "giver": "Cal Hampton",
       "location": "Mariana County > Key Lento",
       "requirement": "Finished Chapter 1 \"Gone Fishing\".",
-      "reward": "Police radio scanner + $150 (at car dropoff)",
+      "reward": "$150",
       "objectives": [
         "Meet Cal",
         "Drive to the Impound in Hamlet",
         "Find the Phoenix in the Impound",
         "Lose the Cops",
-        "Respray the Phoenix and Deliver It",
+        "Respray the Phoenix",
+        "Deliver the Car",
         "Change Your Look"
       ],
       "notes": [],
+      "aka": [
+        "Go See Cal"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -261,38 +286,8 @@
       "detailed": true
     },
     {
-      "id": "pipework",
-      "n": 5,
-      "name": "Pipework",
-      "chapter": 1,
-      "kind": "main",
-      "who": [
-        "jason"
-      ],
-      "summary": "While collecting rent from Mandy, one of Brian's tenants, Jason ends up doing some home repairs.",
-      "giver": "Brian Heder, Mandy",
-      "location": "Mariana County > Key Lento",
-      "requirement": "Finished Chapter 1 main quests – Gear Up, Lab Fees, Just a Scratch, Unwanted Attention.",
-      "reward": "Macizo Cigar (if you pick it up from the floor when Mandy throws it out)",
-      "objectives": [
-        "Meet Mandy",
-        "Follow Mandy",
-        "Pick Up the Plunger",
-        "Fix the Sink"
-      ],
-      "notes": [],
-      "tags": [],
-      "sources": [
-        "gtabase",
-        "powerpyx"
-      ],
-      "url": "https://www.gtabase.com/gta-6/missions/pipework",
-      "powerpyxUrl": "https://www.powerpyx.com/gta-6-pipework-collect-mandys-rent-walkthrough/",
-      "detailed": true
-    },
-    {
       "id": "lab-fees",
-      "n": 6,
+      "n": 5,
       "name": "Lab Fees",
       "chapter": 1,
       "kind": "main",
@@ -300,7 +295,7 @@
         "jason"
       ],
       "summary": "Jason collects Brian's rent from a gift shop that hides more than souvenirs.",
-      "giver": "Jason Duval",
+      "giver": "Brian Heder",
       "location": "Mariana County > Key Lento",
       "requirement": "Finished Chapter 1 \"Gone Fishing\".",
       "reward": "$600",
@@ -311,6 +306,9 @@
         "Stash the Acid in Brian's Lockup"
       ],
       "notes": [],
+      "aka": [
+        "Collect Brian’s Rent"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -318,6 +316,39 @@
       ],
       "url": "https://www.gtabase.com/gta-6/missions/lab-fees",
       "powerpyxUrl": "https://www.powerpyx.com/gta-6-lab-fees-collect-brians-rent-walkthrough/",
+      "detailed": true
+    },
+    {
+      "id": "pipework",
+      "n": 6,
+      "name": "Pipework",
+      "chapter": 1,
+      "kind": "main",
+      "who": [
+        "jason"
+      ],
+      "summary": "While collecting rent from Mandy, one of Brian's tenants, Jason ends up doing some home repairs.",
+      "giver": "Brian Heder, Mandy",
+      "location": "Mariana County > Key Lento",
+      "reward": "Macizo Cigar (if you pick it up from the floor when Mandy throws it out)",
+      "objectives": [
+        "Meet Mandy",
+        "Follow Mandy",
+        "Pick Up the Plunger",
+        "Fix the Sink",
+        "Follow-Up: Mandy and Her Neighbor"
+      ],
+      "notes": [],
+      "aka": [
+        "Collect Mandy’s Rent"
+      ],
+      "tags": [],
+      "sources": [
+        "gtabase",
+        "powerpyx"
+      ],
+      "url": "https://www.gtabase.com/gta-6/missions/pipework",
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-pipework-collect-mandys-rent-walkthrough/",
       "detailed": true
     },
     {
@@ -340,6 +371,9 @@
         "Repair the Engine and Get a Respray"
       ],
       "notes": [],
+      "aka": [
+        "Fix Your Car"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -351,7 +385,7 @@
     },
     {
       "id": "get-shirleys-rum",
-      "name": ". Get Shirley's Rum",
+      "name": "Get Shirley's Rum",
       "chapter": 1,
       "kind": "missable",
       "who": [
@@ -360,7 +394,6 @@
       "summary": "Jason's neighbor Shirley is thirsty for rum and asks him to pick some up from the store.",
       "giver": "Shirley",
       "location": "Mariana County > Key Lento",
-      "requirement": "Finished Chapter 1 Main Mission: Gear Up, Lab Fees, Just a Scratch, Unwanted Attention. Shirley will then call you over on the way to Main Mission: Pipework (Collect Mandy’s Rent). This quest is missable, becomes permanently unavailable when starting Chapter 1 \"Tourist Trap (Take Up Mattia’s Offer)\". It’s not needed for any trophies or completion requirements, so missing it doesn’t lock you out of anything.",
       "reward": "Focus Increase, Professional Criminal Rating Increase",
       "objectives": [
         "Talk to Shirley",
@@ -370,6 +403,7 @@
       "notes": [
         "Both of Shirley's missions can only be completed in Chapter 1 and disappear for good once you start Tourist Trap."
       ],
+      "aka": [],
       "tags": [
         "Missable"
       ],
@@ -383,7 +417,7 @@
     },
     {
       "id": "steal-the-scooter",
-      "name": ". Steal the Scooter",
+      "name": "Steal the Scooter",
       "chapter": 1,
       "kind": "missable",
       "who": [
@@ -392,7 +426,6 @@
       "summary": "Shirley has an unusual plan involving her neighbor's mobility scooter.",
       "giver": "Shirley",
       "location": "Mariana County > Key Lento",
-      "requirement": "Finish Chapter 1 Side Mission \"Get Shirley’s Rum\". This quest is missable, becomes permanently unavailable when starting Chapter 1 \"Tourist Trap (Take Up Mattia’s Offer)\". It’s not needed for any trophies or completion requirements, so missing it doesn’t lock you out of anything.",
       "objectives": [
         "Talk to Shirley",
         "Steal Peggy's Scooter",
@@ -402,6 +435,7 @@
         "The two Shirley Side Missions can only be completed in Chapter 1, once you start the main mission Tourist Trap and then enter Chapter 2 then these objectives disappear.",
         "This quest is missable, becomes permanently unavailable when starting Chapter 1 “Tourist Trap (Take Up Mattia’s Offer)“."
       ],
+      "aka": [],
       "tags": [
         "Missable"
       ],
@@ -426,6 +460,7 @@
       "giver": "Brian Heder",
       "location": "Mariana County > Key Lento",
       "requirement": "Finished Chapter 1 \"Pipework\", then wait a few minutes and you’ll get a call from Brian that marks this quest.",
+      "reward": "$1,200",
       "objectives": [
         "Meet Brian",
         "Pick Up Cal",
@@ -434,6 +469,9 @@
         "Decide Arnold's Fate"
       ],
       "notes": [],
+      "aka": [
+        "Meet Brian"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -461,11 +499,14 @@
         "Meet Kenton",
         "Go to the Diving Spot",
         "Escort the Bachelor Party through the Trench",
-        "Search for Treasure near the Wreck",
+        "Search for Treasure Near the Wreck",
         "Rescue Dobbs",
         "Escort the Bachelor Party to the Boat"
       ],
       "notes": [],
+      "aka": [
+        "Work for Kenton"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -495,6 +536,9 @@
         "Play Street Trash III"
       ],
       "notes": [],
+      "aka": [
+        "Meet Cal"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -522,6 +566,9 @@
         "Drop Off the Groceries"
       ],
       "notes": [],
+      "aka": [
+        "Pick up Groceries & Drop Off Groceries"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -548,6 +595,7 @@
         "Buy Flowers for Lucia"
       ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase",
@@ -575,6 +623,7 @@
         "Buy a Necklace"
       ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase",
@@ -601,6 +650,7 @@
         "Get a New Haircut"
       ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase",
@@ -629,6 +679,7 @@
         "Follow Andy and Collect the Clothes"
       ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase",
@@ -636,6 +687,31 @@
       ],
       "url": "https://www.gtabase.com/gta-6/missions/get-lucias-clothes",
       "powerpyxUrl": "https://www.powerpyx.com/gta-6-get-lucias-clothes-walkthrough/",
+      "detailed": true
+    },
+    {
+      "id": "catch-a-bigger-fish",
+      "name": "Catch a Bigger Fish",
+      "chapter": 1,
+      "kind": "optional",
+      "who": [
+        "jason"
+      ],
+      "summary": "Cal bets Jason he can't land a stoplight parrotfish heavier than 2 lbs.",
+      "giver": "Cal Hampton",
+      "objectives": [
+        "Accept Cal's Challenge",
+        "Get a Boat",
+        "Drop Anchor and Fish",
+        "Send the Catch to Cal"
+      ],
+      "notes": [],
+      "aka": [],
+      "tags": [],
+      "sources": [
+        "gtabase"
+      ],
+      "url": "https://www.gtabase.com/gta-6/missions/catch-a-bigger-fish",
       "detailed": true
     },
     {
@@ -663,6 +739,9 @@
         "Run from the Cops"
       ],
       "notes": [],
+      "aka": [
+        "Lucia’s Release"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -693,6 +772,9 @@
         "Deliver the Cocaine to Donnie's Trailer"
       ],
       "notes": [],
+      "aka": [
+        "Donnie’s Drop"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -723,6 +805,9 @@
         "Move Money into Family Savings"
       ],
       "notes": [],
+      "aka": [
+        "Set Up Bank Account"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -745,6 +830,7 @@
       "giver": "Brian Heder",
       "location": "Mariana County > Key Lento",
       "requirement": "Finished Chapter 1 Missions \"Clean Up After Donnie (Donnie’s Drop)\" & \"Buck Me (Set Up Bank Account)\"",
+      "reward": "$500 + $800 more if you sell the leftover cocaine to Donnie",
       "objectives": [
         "Meet Brian at the Marina",
         "Clean the Boat",
@@ -754,6 +840,9 @@
         "Hurry Home"
       ],
       "notes": [],
+      "aka": [
+        "Meet Brian"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -761,6 +850,34 @@
       ],
       "url": "https://www.gtabase.com/gta-6/missions/down-to-earth",
       "powerpyxUrl": "https://www.powerpyx.com/gta-6-down-to-earth-walkthrough/",
+      "detailed": true
+    },
+    {
+      "id": "meditate-with-lucia",
+      "name": "Meditate with Lucia",
+      "chapter": 1,
+      "kind": "missable",
+      "who": [
+        "jason"
+      ],
+      "summary": "Lucia invites Jason to take a moment and meditate with her at his house.",
+      "giver": "Lucia Caminos",
+      "objectives": [
+        "Talk to Lucia in the Kitchen",
+        "Follow Her to the Balcony",
+        "Accept and Meditate"
+      ],
+      "notes": [
+        "Meditate with Lucia is missable: it’s only available in Chapter 1 and can’t be done later."
+      ],
+      "aka": [],
+      "tags": [
+        "Missable"
+      ],
+      "sources": [
+        "gtabase"
+      ],
+      "url": "https://www.gtabase.com/gta-6/missions/meditate-with-lucia",
       "detailed": true
     },
     {
@@ -784,6 +901,7 @@
         "Search Thorpe Adventures"
       ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase",
@@ -811,6 +929,7 @@
         "Deposit Your Cash"
       ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase",
@@ -839,6 +958,7 @@
         "Family Savings Goals and Perks"
       ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase",
@@ -859,7 +979,7 @@
         "lucia"
       ],
       "summary": "Kat and Mattia invite Jason and Lucia out for a day of partying, starting at the Rusty Anchor.",
-      "giver": "Mattia",
+      "giver": "Mattia Tauro",
       "location": "Mariana County > Key Lento",
       "requirement": "Starts via call after Chapter 1 \"Down to Earth\"",
       "objectives": [
@@ -873,6 +993,9 @@
         "Find Jason"
       ],
       "notes": [],
+      "aka": [
+        "Meet Mattia & Kat"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -893,7 +1016,6 @@
       "summary": "Lucia finished work early and needs a ride home before 4pm.",
       "giver": "Lucia Caminos",
       "location": "Mariana County > Key Lento",
-      "requirement": "At some point during the day after Chapter 1 \"Day Release (Meet Mattia & Kat)\", Lucia will give you a call that she finished her shift early and wants you to come pick her up. During the phone call you can choose \"accept\" to get this optional mission. Declining will skip this. You must pick her up before 4pm or the mission fails (time shows on minimap, phone, and top left of world map).",
       "reward": "builds love with Lucia",
       "objectives": [
         "Accept Lucia's Call",
@@ -901,6 +1023,7 @@
         "Drive Her Home"
       ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase",
@@ -923,6 +1046,7 @@
       "giver": "Brian Heder, Donnie",
       "location": "Mariana County > Southwind",
       "requirement": "Starts via call after Chapter 1 \"Down to Earth\"",
+      "reward": "$1,400",
       "objectives": [
         "Talk to Brian in Southwind",
         "Take Off and Intercept Pilot Pete",
@@ -931,6 +1055,9 @@
         "Hold Off the Final Chapter and Escape"
       ],
       "notes": [],
+      "aka": [
+        "Join Donnie On A Job"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -958,6 +1085,7 @@
         "Pick Up the Glass Top"
       ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase",
@@ -965,6 +1093,36 @@
       ],
       "url": "https://www.gtabase.com/gta-6/missions/building-a-life",
       "powerpyxUrl": "https://www.powerpyx.com/gta-6-building-a-life-walkthrough/",
+      "detailed": true
+    },
+    {
+      "id": "ring-the-bell",
+      "name": "Ring the Bell!",
+      "chapter": 1,
+      "kind": "missable",
+      "who": [
+        "jason"
+      ],
+      "summary": "Cal talks Jason into a few drinks at the Rusty Anchor, and the night ends with Jason making sure his friend gets home in one piece.",
+      "giver": "Cal Hampton",
+      "objectives": [
+        "Answer Cal's Text",
+        "Have a Drink with Cal",
+        "Decide on the Ride Home",
+        "Get Cal to the Car",
+        "Drive Cal Home"
+      ],
+      "notes": [
+        "Ring the Bell! is missable: it's only available in Chapter 1, so stop by the Rusty Anchor before carrying on with Swamped."
+      ],
+      "aka": [],
+      "tags": [
+        "Missable"
+      ],
+      "sources": [
+        "gtabase"
+      ],
+      "url": "https://www.gtabase.com/gta-6/missions/ring-the-bell",
       "detailed": true
     },
     {
@@ -979,7 +1137,7 @@
       "summary": "Brian asks Jason to meet him at the marina before heading out to see the Kingfishers.",
       "giver": "Brian Heder",
       "location": "Mariana County > Key Lento",
-      "requirement": "Finished Chapter 1 main quests – Day Release (Meet Mattia & Kat), Clear Skies (Join Donnie On A Job), Building a Life",
+      "reward": "$1,000",
       "objectives": [
         "Drive to the Kingfishers Camp",
         "Inspect the Pig Pen",
@@ -987,6 +1145,9 @@
         "Rescue Lori"
       ],
       "notes": [],
+      "aka": [
+        "Meet Brian"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -1009,7 +1170,7 @@
       "giver": "Brian Heder",
       "location": "Mariana County > Key Lento",
       "requirement": "automatically starts immediately after Chapter 1 \"Swamped\"",
-      "reward": "Missable – can pick up unique weapon variant “Donnie’s H&L .38” from the trunk of Donnie’s car before destroying it.",
+      "reward": "$200",
       "objectives": [
         "Collect Donnie's Bag",
         "Pack Donnie's Belongings",
@@ -1018,6 +1179,9 @@
       ],
       "notes": [
         "MISSABLE UNIQUE WEAPON VARIANT: Before destroying Donnie’s car, open the trunk to find his unique weapon “Donnie’s H&L .38”."
+      ],
+      "aka": [
+        "Head to Donnie’s Trailer"
       ],
       "tags": [],
       "sources": [
@@ -1040,13 +1204,14 @@
       "giver": "Brian Heder",
       "location": "Leonida Straits Ocean in north-east of Mariana County",
       "requirement": "automatically starts immediately after Chapter 1 \"Swamped\"",
-      "reward": "$1200 if fencing the lost drugs to Brian",
+      "reward": "$1,200 (if you sell the drugs to Brian)",
       "objectives": [
         "Get a Boat",
         "Search Underwater for the Cocaine",
         "Sell the Drugs"
       ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase",
@@ -1077,6 +1242,9 @@
         "Take Lucia Home"
       ],
       "notes": [],
+      "aka": [
+        "Talk to Lucia"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -1097,7 +1265,7 @@
         "lucia"
       ],
       "summary": "Mattia offers Jason and Lucia a simple job that could lead to well-paid work.",
-      "giver": "Lucia Caminos, Mattia",
+      "giver": "Lucia Caminos, Mattia Tauro",
       "location": "Mariana County > Key Lento",
       "requirement": "automatically starts immediately after \"Recalibration\".",
       "objectives": [
@@ -1110,6 +1278,10 @@
         "Escape to Open Water"
       ],
       "notes": [],
+      "aka": [
+        "Take Up Mattia’s Offer"
+      ],
+      "ponr": "Last chance to free-roam in Chapter 1. You lose your pocket cash and the Key Lento house for good, so put money in Family Savings and make a manual save first.",
       "tags": [],
       "sources": [
         "gtabase",
@@ -1137,6 +1309,7 @@
         "Escape the Area"
       ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase",
@@ -1167,6 +1340,7 @@
         "Defend the Ambulance"
       ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase",
@@ -1195,6 +1369,7 @@
         "Look Inside the Bag"
       ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase",
@@ -1222,7 +1397,12 @@
         "Stop the Ambulance",
         "Destroy the Ambulance"
       ],
-      "notes": [],
+      "notes": [
+        "This mission is missable: if you don’t do it before Slam Dunk, the police find the ambulance and the objective disappears."
+      ],
+      "aka": [
+        "Move the Ambulance"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -1235,7 +1415,7 @@
     {
       "id": "take-care-of-jason",
       "n": 28,
-      "name": "Take Care of Jason",
+      "name": "Play Nurse",
       "chapter": 2,
       "kind": "main",
       "who": [
@@ -1250,6 +1430,9 @@
         "Check In on Jason Regularly"
       ],
       "notes": [],
+      "aka": [
+        "Take Care of Jason"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -1276,6 +1459,7 @@
         "See Linda, the Manager"
       ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase",
@@ -1304,6 +1488,7 @@
         "Return to the Motel"
       ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase",
@@ -1326,7 +1511,7 @@
       "giver": "Vicki",
       "location": "Kelly County > Starlet Motel",
       "requirement": "Complete Chapter 2 Main Missions \"Overnight Charges (See Linda, The Manager)\" &\"Just Moved In\".",
-      "reward": "$50 via BuckMe, Vicki pays you back the money for the pills.",
+      "reward": "$50 back from Vicki via BuckMe",
       "objectives": [
         "Ask Around the Motel",
         "Confront Vicki",
@@ -1336,6 +1521,9 @@
         "Take Dunk Home"
       ],
       "notes": [],
+      "aka": [
+        "Find Painkillers"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -1362,6 +1550,7 @@
         "Get a Gun"
       ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase",
@@ -1392,6 +1581,9 @@
         "Register Your New Vehicle"
       ],
       "notes": [],
+      "aka": [
+        "Take A Vehicle to Moses"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -1418,6 +1610,7 @@
         "Change Your Hair"
       ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase",
@@ -1444,6 +1637,7 @@
         "Buy a New Outfit"
       ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase",
@@ -1456,7 +1650,7 @@
     {
       "id": "painkiller-supplier",
       "n": 35,
-      "name": "Painkiller Supplier",
+      "name": "Got Pills?",
       "chapter": 2,
       "kind": "main",
       "who": [
@@ -1471,6 +1665,9 @@
         "Wait for Dunk's Call"
       ],
       "notes": [],
+      "aka": [
+        "Painkiller Supplier"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -1493,12 +1690,15 @@
       "giver": "Moses",
       "location": "Kelly County > Port Gellhorn",
       "requirement": "Finished Chapter 2 Main Mission \"Moses (Take A Vehicle to Moses)\"",
-      "reward": "Reward: $1250 + $500 if car delivered in good condition. Also shortly after this, Moses will send you a text message and gifts you the Port Gellhorn Garage for storing vehicles. You also unlock Vice City Real Estate App on your phone for buying all Garages.",
+      "reward": "Up to $1,375 (less if the Crawler is damaged)",
       "objectives": [
         "Find the '82 Crawler",
         "Deliver the Car to Moses"
       ],
       "notes": [],
+      "aka": [
+        "Steal the Crawler for Moses"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -1526,6 +1726,7 @@
         "Pay Linda"
       ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase",
@@ -1547,8 +1748,7 @@
       "summary": "Go to Dunk's trailer and find out how he plans to get stronger painkillers for Jason.",
       "giver": "Dunk",
       "location": "Kelly County > Port Gellhorn > Dunk’s Trailer",
-      "requirement": "Finished all previous Main Missions in Chapter 2, then wait for Dunk to call you (Painkiller Supplier)",
-      "reward": "Painkillers for Jason, Dunk unlocked as a Fence, $1700 via BuckMe from Dunk on the next day. When he calls you the next day, he also marks 2 robbery locations on the map. Optionally, looting Bill’s body also gives around $1000.",
+      "reward": "$1,700 from Dunk via BuckMe (next day)",
       "objectives": [
         "Meet Dunk at His Trailer",
         "Grab Doctor Bill",
@@ -1558,6 +1758,9 @@
         "Take Dunk Back to His Trailer"
       ],
       "notes": [],
+      "aka": [
+        "Find Painkillers"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -1588,6 +1791,9 @@
         "Lose the Cops"
       ],
       "notes": [],
+      "aka": [
+        "Check on Jason"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -1611,13 +1817,14 @@
       "giver": "Jason Duval, Lucia Caminos",
       "location": "Kelly County > Starlet Motel",
       "requirement": "Finished Chapter 2 \"Breakfast Run\".",
-      "reward": "can now freely switch between playing Lucia or Jason",
+      "reward": "BuckMe Silver Checking Account ($100,000 limit) + $2,000 interest if you reached the first $5,000 Family Savings goal",
       "objectives": [
         "Go to the Motel Kitchen with Lucia",
         "Buy Lucia a Coffee",
         "Interact with Your Partner"
       ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase",
@@ -1625,6 +1832,71 @@
       ],
       "url": "https://www.gtabase.com/gta-6/missions/coffee-break",
       "powerpyxUrl": "https://www.powerpyx.com/gta-6-coffee-break-walkthrough/",
+      "detailed": true
+    },
+    {
+      "id": "thrillbillies",
+      "name": "Thrillbillies",
+      "chapter": 2,
+      "kind": "optional",
+      "who": [
+        "jason",
+        "lucia"
+      ],
+      "summary": "There's prize money to be won at the Thrillbilly Mud Club for anyone willing to get dirty.",
+      "giver": "Billy",
+      "location": "Kelly County > Thrillbilly Mud Club",
+      "requirement": "Automatically marked on map after Chapter 2 Main Mission \"Coffee Break\"",
+      "reward": "Up to $2,500 depending on your race position + Up to $2,500, depending on your race placement",
+      "objectives": [
+        "Buy a New Outfit at the Merch Stall",
+        "Rent a Bike at Roostere's Rentals",
+        "Beat a Member of Billy's Crew"
+      ],
+      "notes": [],
+      "aka": [
+        "Check Out the Mud Club"
+      ],
+      "tags": [],
+      "sources": [
+        "gtabase",
+        "powerpyx"
+      ],
+      "url": "https://www.gtabase.com/gta-6/missions/thrillbillies",
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-thrillbillies-check-out-the-mud-club-walkthrough/",
+      "detailed": true
+    },
+    {
+      "id": "twist-wrist-smash-grab",
+      "name": "Twist Wrist, Smash, Grab",
+      "chapter": 2,
+      "kind": "optional",
+      "who": [
+        "jason",
+        "lucia"
+      ],
+      "summary": "Billy is planning a job and needs one more rider to join his crew.",
+      "giver": "Billy",
+      "location": "Kelly County > Port Gellhorn",
+      "requirement": "Finished optional mission \"Thrillbillies (Check Out the Mud Club)\" and wait for phone message from Billy",
+      "reward": "$2,000",
+      "objectives": [
+        "Meet Billy",
+        "Stop the Armored Van",
+        "Blow the Rear Doors",
+        "Follow Billy"
+      ],
+      "notes": [],
+      "aka": [
+        "Join Billy on a Job"
+      ],
+      "tags": [],
+      "sources": [
+        "gtabase",
+        "powerpyx"
+      ],
+      "url": "https://www.gtabase.com/gta-6/missions/twist-wrist-smash-grab",
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-twist-wrist-smash-grab-join-billy-on-a-job-walkthrough/",
       "detailed": true
     },
     {
@@ -1647,6 +1919,7 @@
         "Fence the Stolen Goods"
       ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase",
@@ -1678,6 +1951,7 @@
       "notes": [
         "The trophy isn't missable."
       ],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase",
@@ -1705,6 +1979,7 @@
         "Steal Lucia's Car from the Impound"
       ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase",
@@ -1733,6 +2008,7 @@
         "Earn at Least $15,000"
       ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase",
@@ -1756,13 +2032,18 @@
       "giver": "Vicki",
       "location": "Kelly County > Port Gellhorn",
       "requirement": "Finished Chapter 2 \"Coffee Break\", clean up other pending main quests and wait for call from Vicki",
-      "reward": "$10,000 the next day via BuckMe from Vicki",
+      "reward": "$10,000 from Vicki via BuckMe (next day) + At least $1,800 in cash (from helping Frankie and Mario or from Frankie’s office)",
       "objectives": [
         "Find a Way Backstage",
         "Rob the Delights Safe",
-        "Escape the Bikers"
+        "Escape the Bikers",
+        "(Optional) Get New Clothes",
+        "Meet with Vicki"
       ],
       "notes": [],
+      "aka": [
+        "Rob Vicki’s Boss"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -1785,14 +2066,18 @@
       "summary": "When they're ready, Jason and Lucia pack up and leave the motel to meet Dre'Quan in Vice City.",
       "giver": "Jason Duval, Lucia Caminos",
       "location": "Kelly County > Scarlet Motel",
-      "requirement": "Finished all Chapter 2 main quests and have at least $15,000",
       "objectives": [
         "Start the Mission",
         "Regroup with Lucia",
         "Defend Yourself and Follow Jason",
-        "Jump to the Car and Escape"
+        "Jump to Jason's Car",
+        "Escape the Pursuit"
       ],
       "notes": [],
+      "aka": [
+        "Move to Vice City"
+      ],
+      "ponr": "Starting it ends Chapter 2 and the Starlet Motel stops being your home. Use the motel first (outfits, stored items, the two collectible cards inside) and make a manual save.",
       "tags": [],
       "sources": [
         "gtabase",
@@ -1821,9 +2106,11 @@
         "Go to the Jack of Hearts",
         "Enter the Jack of Hearts",
         "Throw Money to the Dancers",
+        "Follow Dre'Quan",
         "Go to the Apartment"
       ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase",
@@ -1848,14 +2135,17 @@
       "requirement": "Complete Chapter 3 \"Welcome to Vice City\"",
       "reward": "$1,500 (for selling Pure product)",
       "objectives": [
-        "Drive to the pick-up location",
-        "Choose which product to take",
-        "Drive to the deal location",
-        "Take the money",
-        "Deal with the confrontation",
-        "Take Dre’Quan to Southside"
+        "Meet Dre'Quan in the Studio",
+        "Drive to the Pick-Up Location",
+        "Choose Which Product to Take",
+        "Make the Deal",
+        "Deal with the Confrontation",
+        "Take Dre'Quan to Southside"
       ],
       "notes": [],
+      "aka": [
+        "Go See Dre’Quan"
+      ],
       "tags": [
         "Jason only"
       ],
@@ -1878,24 +2168,22 @@
         "lucia"
       ],
       "summary": "Jason and Lucia go on a double date with Brian and Lori Heder.",
-      "giver": "Brian",
+      "giver": "Brian Heder",
       "location": "Vice City > Bayside",
       "requirement": "Complete Chapter 3 \"Dealer’s Choice\"",
       "reward": "Cut-off Tool (to open orange SCOOP containers)",
       "objectives": [
-        "Go to the restaurant",
-        "Meet Brian at the bar",
-        "Go to the van",
-        "Open the van’s rear doors",
-        "Go to the dockyard",
-        "Search the dockyard for the Scoop containers",
-        "Break into the container",
-        "Steal the car from the container",
-        "Break the car out of the container",
-        "Lose the cops",
-        "Drive to the lockup"
+        "Dinner at the Rooftop Bar",
+        "Talk to Brian",
+        "Take the Van to the Dockyard",
+        "Find the SCOOP Container",
+        "Chase the Container",
+        "Lose the Cops and Reach the Lockup"
       ],
       "notes": [],
+      "aka": [
+        "Meet Brian & Lori"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -1919,24 +2207,21 @@
       "giver": "Jason Duval, Lucia Caminos",
       "location": "Vice City > Bayside (Part 1), Mariana County > Capri (Parts 2 & 3)",
       "requirement": "Complete Chapter 3 \"Dealer’s Choice\"",
-      "reward": "Dependent on outcome:",
+      "reward": "Around $2,500 in jewelry and cash",
       "objectives": [
-        "Go to the antique store",
-        "(Optional) Explore Capri Together",
-        "(Optional) Call Halifax about the Statue",
-        "Get into Evelyn Andrews Antiques",
-        "Get inside the through the window",
-        "Let Jason in",
-        "Find the statue",
-        "Go to the motel",
-        "Search for Halifax in the motel",
-        "Go to Mayram’s house",
+        "Go to the Antique Store in Capri",
+        "Meet Evelyn and Halifax",
+        "Break into Evelyn Andrews Antiques",
+        "Search for Halifax at the Motel",
+        "Go to Maryam's House",
         "Chase Halifax",
-        "Approach Halifax",
-        "Call Jason"
+        "Deal with Halifax"
       ],
       "notes": [
         "This isn’t required for overall completion or progressing the story, but you miss out on some extra monetary rewards."
+      ],
+      "aka": [
+        "Visit the Antique Store"
       ],
       "tags": [],
       "sources": [
@@ -1961,20 +2246,18 @@
       "location": "Vice City > Peacock Bay",
       "requirement": "Complete Chapter 3 \"Dealer’s Choice\"",
       "objectives": [
-        "Drive to the house",
-        "Follow Mia",
-        "Explore the house",
-        "Help Mia",
-        "Clear the junk from the front lawn",
-        "Follow Mia",
-        "Grab the mattress",
-        "Save Mia",
-        "Get in the excavator",
-        "Smash up the gang member’s property",
-        "Get in Mia’s car",
-        "Drive to Mia’s office"
+        "Meet Mia in Peacock Bay",
+        "Explore the House",
+        "Clear the Junk from the Front Lawn",
+        "Pull the Mattress out of the Pool",
+        "Fight Off an Alligator",
+        "Smash Up the Gang's Property",
+        "Drive to Mia's Office"
       ],
       "notes": [],
+      "aka": [
+        "Catch Up With Mia"
+      ],
       "tags": [
         "Lucia only"
       ],
@@ -1991,59 +2274,32 @@
       "name": "Get Your Wheels",
       "chapter": 3,
       "kind": "optional",
-      "who": [],
-      "summary": "Get yourself a set of wheels in Vice City.",
-      "objectives": [],
-      "notes": [],
-      "tags": [],
-      "sources": [
-        "gtabase"
-      ],
-      "url": "https://www.gtabase.com/gta-6/missions/get-your-wheels",
-      "detailed": false
-    },
-    {
-      "id": "south-leonida-real-estate",
-      "n": 49,
-      "name": "South Leonida Real Estate",
-      "chapter": 3,
-      "kind": "main",
       "who": [
+        "jason",
         "lucia"
       ],
-      "summary": "Lucia meets up with Mia again and has another run-in with the M7 gang.",
-      "giver": "Mia",
-      "location": "Mariana County > Hamlet",
-      "requirement": "Complete Chapter 3 \"Mami Knows Best\"",
-      "reward": "$2,000 from Mia many in-game days after completing the mission",
+      "summary": "Get yourself a set of wheels in Vice City.",
+      "giver": "Yourself",
+      "location": "Vice City",
+      "requirement": "automatically in the map tasks after Chapter 3 \"Dealer’s Choice\", but it’s only visible when clicking the map’s story icon, doesn’t have a map marker of its own as the quest can be done anywhere and not at a fixed location.",
+      "reward": "Get a personal vehicle for Chapter 3",
       "objectives": [
-        "Go to the house",
-        "Find Mia",
-        "Go outside",
-        "Follow the car",
-        "Search the building for Mia",
-        "Get in the car",
-        "Drive to the property",
-        "Drive to the next property",
-        "Follow Mia",
-        "Protect Mia/Find Viper",
-        "Get back to Mia"
+        "Get a Vehicle for Vice City"
       ],
       "notes": [],
-      "tags": [
-        "Lucia only"
-      ],
+      "aka": [],
+      "tags": [],
       "sources": [
         "gtabase",
         "powerpyx"
       ],
-      "url": "https://www.gtabase.com/gta-6/missions/south-leonida-real-estate",
-      "powerpyxUrl": "https://www.powerpyx.com/gta-6-south-leonida-real-estate-meet-mia-walkthrough/",
+      "url": "https://www.gtabase.com/gta-6/missions/get-your-wheels",
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-get-your-wheels-walkthrough/",
       "detailed": true
     },
     {
       "id": "tyrone",
-      "n": 50,
+      "n": 49,
       "name": "Tyrone",
       "chapter": 3,
       "kind": "main",
@@ -2052,38 +2308,43 @@
       ],
       "summary": "Jason goes to see Tyrone about some work.",
       "giver": "Tyrone",
-      "objectives": [],
+      "objectives": [
+        "Go to Tyrone's Apartment",
+        "Talk to Tyrone"
+      ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/tyrone",
-      "detailed": false
+      "detailed": true
     },
     {
       "id": "here-kitty-kitty",
-      "n": 51,
+      "n": 50,
       "name": "Here, Kitty Kitty",
       "chapter": 3,
       "kind": "main",
       "who": [
         "jason"
       ],
-      "summary": "Jason goes to see Tyrone and ends up looking for a man named Charles.",
+      "summary": "Jason tracks down a man named Charles to find out where Kitty Litter comes from.",
       "giver": "Tyrone",
       "location": "Vice City > La Perle",
       "requirement": "Complete Chapter 3 \"Dubious Provenance\" Part 1",
       "reward": "Tyrone unlocked as a Drop Off – Goods",
       "objectives": [
-        "Go to Charles’ apartment",
-        "Find out where Charles is",
-        "Go to the camp in La Perle",
-        "Chase after Charles",
-        "Approach Charles",
-        "Search Charles’ body"
+        "Go to Charles' Apartment",
+        "Go to the Camp in La Perle",
+        "Chase Charles",
+        "Search Charles"
       ],
       "notes": [],
+      "aka": [
+        "Speak with Tyrone"
+      ],
       "tags": [
         "Jason only"
       ],
@@ -2097,41 +2358,34 @@
     },
     {
       "id": "send-money-to-lorena",
-      "n": 52,
+      "n": 51,
       "name": "Send Money to Lorena",
       "chapter": 3,
       "kind": "main",
-      "who": [],
+      "who": [
+        "lucia"
+      ],
       "summary": "Send some money to Lorena.",
-      "objectives": [],
+      "giver": "Lorena",
+      "location": "Anywhere",
+      "requirement": "starts after Chapter 3 \"Mami Knows Best (Catch Up With Mia)\" while playing as Lucia, via call with Lorena – doesn’t have a map marker but is a main objective when pressing D-Pad Right on map’s storybook icon.",
+      "objectives": [
+        "Send Lorena the Money"
+      ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/send-money-to-lorena",
-      "detailed": false
-    },
-    {
-      "id": "encrypted-hard-drive",
-      "n": 53,
-      "name": "Encrypted Hard Drive",
-      "chapter": 3,
-      "kind": "main",
-      "who": [],
-      "summary": "Find out more about the encrypted hard drive from the bag.",
-      "objectives": [],
-      "notes": [],
-      "tags": [],
-      "sources": [
-        "gtabase"
-      ],
-      "url": "https://www.gtabase.com/gta-6/missions/encrypted-hard-drive",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-send-money-to-lorena-walkthrough/",
+      "detailed": true
     },
     {
       "id": "car-service",
-      "n": 54,
+      "n": 52,
       "name": "Car Service",
       "chapter": 3,
       "kind": "main",
@@ -2139,17 +2393,20 @@
         "lucia"
       ],
       "summary": "Lucia steals a car for Raul.",
-      "giver": "Raul",
+      "giver": "Raul Bautista",
       "location": "Vice City > Salton",
       "requirement": "Complete Chapter 3 \"Meet the Heders\"",
-      "reward": "$3000 + Randy unlocked as Drop-off – Vehicles + Wanted areas in Port Gellhorn & Key Lento are cleared",
+      "reward": "$3,000",
       "objectives": [
-        "Search the chop shop for the Schafter V12",
+        "Grab the Gear",
+        "Get into the Chop Shop",
         "Steal the Schafter V12",
-        "Escape the area",
-        "Deliver the car to Leonida Auto World"
+        "Deliver It to Leonida Auto World"
       ],
       "notes": [],
+      "aka": [
+        "Steal The Car for Raul"
+      ],
       "tags": [
         "Lucia only"
       ],
@@ -2163,24 +2420,35 @@
     },
     {
       "id": "send-more-money-to-lorena",
-      "n": 55,
+      "n": 53,
       "name": "Send More Money to Lorena",
       "chapter": 3,
       "kind": "main",
-      "who": [],
+      "who": [
+        "jason",
+        "lucia"
+      ],
       "summary": "Send another payment to Lorena.",
-      "objectives": [],
+      "giver": "Lorena",
+      "location": "Anywhere",
+      "requirement": "Finished Chapter 3 \"Send Money to Lorena\" and wait until she sends a picture of Tommy and this mission gets added to the map’s story mission list.",
+      "objectives": [
+        "Send Lorena the Money"
+      ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/send-more-money-to-lorena",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-send-more-money-to-lorena-walkthrough/",
+      "detailed": true
     },
     {
       "id": "top-billing",
-      "n": 56,
+      "n": 54,
       "name": "Top Billing",
       "chapter": 3,
       "kind": "main",
@@ -2189,26 +2457,22 @@
         "lucia"
       ],
       "summary": "Jason, Lucia and Dre'Quan go to see the Real Dimez in concert.",
-      "giver": "Dre’Quan",
+      "giver": "Dre'Quan Priest",
       "location": "Vice City > Crosstown",
       "requirement": "Complete Chapter 3 \"Car Service (Steal The Car for Raul)\"",
       "objectives": [
-        "Go backstage",
+        "Head Backstage",
         "Find the Dimez",
-        "Go to the Dimez in the parking lot",
         "Follow Roxy",
-        "Go to Peewees",
-        "Order from the clerk",
-        "Get in Bae-Luxe’s car",
-        "Go to the house party",
-        "Find Roxy",
-        "Lure Jacki away from the door",
-        "Go to Roxy",
-        "Deal with Kaamal",
-        "Cut the power",
-        "Follow Roxy"
+        "Stop at Peewees",
+        "Get Past Jacki",
+        "Deal with Kamal",
+        "Cut the Power"
       ],
       "notes": [],
+      "aka": [
+        "Watch the Real Dimez"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -2220,7 +2484,7 @@
     },
     {
       "id": "boobie-time",
-      "n": 57,
+      "n": 55,
       "name": "Boobie Time",
       "chapter": 3,
       "kind": "main",
@@ -2228,21 +2492,22 @@
         "jason"
       ],
       "summary": "Jason spends some time driving Boobie around Vice City.",
-      "giver": "Boobie",
+      "giver": "Boobie Ike",
       "location": "Vice City > Crosstown",
       "requirement": "Complete Chapter 3 \"Dubious Provenance (Part 1)\"",
       "reward": "Yasmani unlocked as a Drop Off – Goods",
       "objectives": [
-        "Get in Boobie’s car",
-        "Go to the pick-up location",
-        "Go to the club",
-        "Retrieve the cash bag",
+        "Drive Boobie Around",
+        "Make the Pickups",
+        "Go to the Club",
+        "Get the Cash Bag Back",
         "Return to Boobie",
-        "Get in your car",
-        "Go to the smoke shop",
-        "Enter the smoke shop"
+        "Meet Yasmani"
       ],
       "notes": [],
+      "aka": [
+        "Talk to Boobie"
+      ],
       "tags": [
         "Jason only"
       ],
@@ -2255,8 +2520,41 @@
       "detailed": true
     },
     {
+      "id": "yasmanis-jewelry-jobs",
+      "n": 56,
+      "name": "Yasmani's Jewelry Jobs",
+      "chapter": 3,
+      "kind": "main",
+      "who": [
+        "jason",
+        "lucia"
+      ],
+      "summary": "Hit a series of jewelry stores around Vice City and sell the loot to Yasmani.",
+      "giver": "Yasmani",
+      "location": "Vice City/Ocean Beach Banks",
+      "requirement": "Complete Chapter 3 \"Boobie Time\"",
+      "reward": "$20,000 for the requested items",
+      "objectives": [
+        "Plan Your Order",
+        "Hit Casa de Empeño",
+        "Hit Richardson Jewelry",
+        "Hit Donovan Banks & Co.",
+        "Sell to Yasmani"
+      ],
+      "notes": [],
+      "aka": [],
+      "tags": [],
+      "sources": [
+        "gtabase",
+        "powerpyx"
+      ],
+      "url": "https://www.gtabase.com/gta-6/missions/yasmanis-jewelry-jobs",
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/",
+      "detailed": true
+    },
+    {
       "id": "first-impressions",
-      "n": 58,
+      "n": 57,
       "name": "First Impressions",
       "chapter": 3,
       "kind": "main",
@@ -2265,21 +2563,22 @@
         "lucia"
       ],
       "summary": "Jason and Lucia meet Raul for the first time.",
-      "giver": "Raul",
+      "giver": "Raul Bautista",
       "location": "Vice Beach > Waxman Island",
       "requirement": "Complete Chapter 3 \"Car Service (Steal The Car for Raul)\"",
       "reward": "$3,000",
       "objectives": [
-        "Get in the car",
-        "Go to the meetup",
-        "Hold off the cops",
-        "Drive to Rialto Islands",
-        "Go to the parking lot",
-        "Get out of your car",
-        "Get in the van",
-        "Drive Raul to the drop-off"
+        "Open the Garage",
+        "Pick Up Raul",
+        "Hold Off the Cops",
+        "Escape to Rialto Islands",
+        "Switch Vehicles",
+        "Drop Off Raul"
       ],
       "notes": [],
+      "aka": [
+        "Meeting with Raul"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -2291,7 +2590,7 @@
     },
     {
       "id": "caught-slipping",
-      "n": 59,
+      "n": 58,
       "name": "Caught Slipping",
       "chapter": 3,
       "kind": "main",
@@ -2304,14 +2603,13 @@
       "location": "Vice City > Bayside",
       "requirement": "Complete Chapter 3 \"Boobie Time\" & \"First Impressions\"",
       "objectives": [
-        "Catch the thief",
-        "Search the thief’s bag",
-        "Catch the thief",
-        "Search the thief’s bag",
-        "Go to Big House Storage",
-        "Follow Jason"
+        "Catch the First Thief",
+        "Search the Bag",
+        "Catch the Second Thief",
+        "Go to Big House Storage"
       ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
         "gtabase",
@@ -2323,7 +2621,7 @@
     },
     {
       "id": "crosstown-traffic",
-      "n": 60,
+      "n": 59,
       "name": "Crosstown Traffic",
       "chapter": 3,
       "kind": "main",
@@ -2332,20 +2630,22 @@
         "lucia"
       ],
       "summary": "Lucia tails a gang member for Raul, while Jason goes to meet Karim.",
-      "giver": "Raul",
+      "giver": "Raul Bautista",
       "location": "Lucia – Vice City > Stockyard / Jason – Vice City > La Perle",
       "requirement": "Complete Chapter 3 \"Car Service (Steal The Car for Raul)\"",
       "reward": "$3,000",
       "objectives": [
-        "Follow the boat",
-        "Go to the next station",
-        "Get on the metro",
+        "Follow the Boats",
+        "Catch the Metro",
         "Confront the Guardia Brother",
-        "Hijack the boat",
-        "Push the emergency stop button",
-        "Defend the boat"
+        "Hijack the Boat",
+        "Stop the Train",
+        "Defend the Boat"
       ],
       "notes": [],
+      "aka": [
+        "Meet Raul"
+      ],
       "tags": [
         "Lucia only",
         "Jason only"
@@ -2360,7 +2660,7 @@
     },
     {
       "id": "credit-check",
-      "n": 61,
+      "n": 60,
       "name": "Credit Check",
       "chapter": 3,
       "kind": "main",
@@ -2369,38 +2669,22 @@
         "lucia"
       ],
       "summary": "Raul invites Jason and Lucia to his base to meet his crew.",
-      "giver": "Raul",
+      "giver": "Raul Bautista",
       "location": "Vice City > Crosstown",
       "requirement": "Complete Chapter 3 \"Crosstown Traffic\"",
-      "reward": "$6,000 + Dye Pack Jammer (allows stealing Marked Bills) + Bank Jobs / Big Bank Jobs / Payday Loans marked as Robbery Targets on map (green robbery icons)",
+      "reward": "$6,000",
       "objectives": [
-        "Talk to Andrea",
-        "Choose a pair of masks",
-        "Talk to Karim",
-        "Pick up the dye pack jammer",
-        "Leave the planning room",
-        "Go to the Fleeca Bank",
-        "Park outside the bank",
-        "Enter the bank",
-        "Rob the bank",
-        "Leave the bank",
-        "Go to the next Fleeca Bank",
-        "Park outside the bank",
-        "Tell your partner to wait",
-        "Enter the bank",
-        "Rob the bank",
-        "Leave the area",
-        "Go to the next Fleeca Bank",
-        "Park outside the bank",
-        "Tell your partner to wait",
-        "Enter the bank",
-        "Rob the bank",
-        "Leave the bank",
-        "Lose the cops",
-        "Go to your apartment",
-        "Answer the door"
+        "Meet the Crew",
+        "Rob the Washington Beach Fleeca",
+        "Hit the Second Bank",
+        "Hit the Final Bank",
+        "Escape and Regroup",
+        "Open the Door"
       ],
       "notes": [],
+      "aka": [
+        "Meet Raul’s Crew"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -2411,9 +2695,9 @@
       "detailed": true
     },
     {
-      "id": "clonin-keys-makin-gs",
-      "n": 62,
-      "name": "Steal the Zorrusso for Randy",
+      "id": "steal-the-zorrusso-for-randy",
+      "n": 61,
+      "name": "Clonin' Keys, Makin' Gs",
       "chapter": 3,
       "kind": "main",
       "who": [
@@ -2424,40 +2708,26 @@
       "giver": "Randy",
       "location": "Vice Beach > Ocean Beach",
       "requirement": "Complete Chapter 3 \"Crosstown Traffic\"",
-      "reward": "$21,250 + $10,000 bonus if car is delivered in good condition + Key Cloner (allows stealing high-end cars) + can sell Key Cloner cars to Randy + Randy’s Wish List optional questline",
+      "reward": "$21,250 + $10,000 bonus if the car is delivered in good condition",
       "objectives": [
-        "Install the key cloner",
-        "Search the area for the Zorruso",
+        "Get into the Garage",
+        "Install the Key Cloner",
         "Steal the Zorrusso",
-        "Drive the Zorrusso to Randy",
-        "Follow Randy"
+        "Drive It to Randy",
+        "Randy's Wish List"
       ],
       "notes": [],
+      "aka": [
+        "Steal the Zorrusso for Randy"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
         "powerpyx"
       ],
-      "url": "https://www.gtabase.com/gta-6/missions/clonin-keys-makin-gs",
+      "url": "https://www.gtabase.com/gta-6/missions/steal-the-zorrusso-for-randy",
       "powerpyxUrl": "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/",
       "detailed": true
-    },
-    {
-      "id": "rauls-next-job",
-      "n": 63,
-      "name": "Raul's Next Job",
-      "chapter": 3,
-      "kind": "main",
-      "who": [],
-      "summary": "Raul gets in touch about his next job.",
-      "objectives": [],
-      "notes": [],
-      "tags": [],
-      "sources": [
-        "gtabase"
-      ],
-      "url": "https://www.gtabase.com/gta-6/missions/rauls-next-job",
-      "detailed": false
     },
     {
       "id": "race-against-yago",
@@ -2470,14 +2740,15 @@
       "summary": "Take on Yago in a race. Time-sensitive and missable.",
       "giver": "Yago",
       "location": "Vice City > Salton",
-      "requirement": "Finished Yago’s 2nd side mission Bumper to Bumper (Mentor Yago), then wait and play other quests until Yago message you (takes few in-game days)",
-      "reward": "Varying amount depending on placement in race ($3800 for 1st place)",
+      "reward": "Prize money based on your finishing position ($3,800 for first place)",
       "objectives": [
-        "Finish the race"
+        "Reach the Race Meet",
+        "Pick the Freeway Run"
       ],
       "notes": [
-        "This has the “Limited Time” hourglass icon on it, do it as soon as possible to not miss out on it."
+        "Race Against Yago is missable: if the hourglass runs out, the mission disappears."
       ],
+      "aka": [],
       "tags": [
         "Time-sensitive",
         "Missable"
@@ -2492,7 +2763,7 @@
     },
     {
       "id": "sinfrontera-national-bank",
-      "n": 64,
+      "n": 62,
       "name": "Sinfrontera National Bank",
       "chapter": 3,
       "kind": "main",
@@ -2501,16 +2772,19 @@
         "lucia"
       ],
       "summary": "Jason and Lucia scope out a bank as preparations for a big heist begin.",
-      "giver": "Raul",
+      "giver": "Raul Bautista",
       "location": "Vice City > Tequesta",
       "requirement": "Complete Chapter 3 \"Credit Check\"",
       "objectives": [
-        "Enter the bank",
-        "Follow Jason",
-        "Check for security features",
-        "Join Raul"
+        "Go to the Bank",
+        "Wait With Jason",
+        "Spot the Security Features",
+        "Meet Raul and Andrea"
       ],
       "notes": [],
+      "aka": [
+        "Scope Out the Bank"
+      ],
       "arc": "The Cartel Heist",
       "tags": [],
       "sources": [
@@ -2523,7 +2797,7 @@
     },
     {
       "id": "security-expert",
-      "n": 65,
+      "n": 63,
       "name": "Security Expert",
       "chapter": 3,
       "kind": "main",
@@ -2532,19 +2806,17 @@
         "lucia"
       ],
       "summary": "Jason and Lucia meet a security expert who could help with the heist.",
-      "giver": "Raul",
+      "giver": "Raul Bautista",
       "location": "Leonard County > Waning Sands",
       "requirement": "Complete Chapter 3 \"Sinfrontera National Bank\"",
       "objectives": [
-        "Find Nicole",
-        "Park the vehicle",
-        "Find Nicole",
-        "Pick up Nicole",
-        "Escape with Nicole",
-        "Escape the area",
-        "Take Nicole to the planning room"
+        "Drive to Waning Sands",
+        "Sneak Into the House",
+        "Carry Nicole Out",
+        "Bring Her to the Planning Room"
       ],
       "notes": [],
+      "aka": [],
       "arc": "The Cartel Heist",
       "tags": [],
       "sources": [
@@ -2557,25 +2829,38 @@
     },
     {
       "id": "heist-planning",
-      "n": 66,
+      "n": 64,
       "name": "Heist Planning",
       "chapter": 3,
       "kind": "main",
-      "who": [],
-      "summary": "Go over the plan for the upcoming heist.",
-      "objectives": [],
+      "who": [
+        "jason",
+        "lucia"
+      ],
+      "summary": "Raul is assembling a crew to rob the Sinfrontera National Bank, and there’s plenty of prep work to do first.",
+      "giver": "Raul",
+      "location": "Vice City",
+      "requirement": "automatically gets added to map’s mission list after Chapter 3 \"Security Expert\"",
+      "reward": "None, but can do The Cartel Heist to finish Chapter 3.",
+      "objectives": [
+        "What Heist Planning Is",
+        "Complete the Prep Work"
+      ],
       "notes": [],
+      "aka": [],
       "arc": "The Cartel Heist",
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/heist-planning",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-heist-planning-walkthrough/",
+      "detailed": true
     },
     {
       "id": "ride-or-die",
-      "n": 67,
+      "n": 65,
       "name": "Ride or Die",
       "chapter": 3,
       "kind": "main",
@@ -2583,25 +2868,21 @@
         "jason"
       ],
       "summary": "Jason helps out Dre'Quan.",
-      "giver": "Dre’Quan",
+      "giver": "Dre'Quan Priest",
       "location": "Vice City > Crosstown",
       "requirement": "Complete Chapter 3 \"Credit Check\"",
       "objectives": [
-        "Go to the Eris store",
-        "Objective 2",
-        "Find a pair of DWNPLY sneakers",
-        "Return to Dre’Quan",
-        "Follow Dre’Quan to the VIP lounge",
-        "Approach DWNPLY",
-        "Hand DWNPLY the shoes",
-        "Take DWNPLY’s keys",
-        "Escape with Dre’Quan",
-        "Search the parking lot for DWNPLY’s car",
-        "Steal DWNPLY’s car",
-        "Drive to the Speedshop",
-        "Escape with DWNPLY’s car"
+        "Meet Dre'Quan at the Jack of Hearts",
+        "Get a Pair of DWNPLY Sneakers",
+        "Get Into the VIP Lounge",
+        "Lift DWNPLY's Keys",
+        "Find the Car",
+        "Deliver It to the Speedshop"
       ],
       "notes": [],
+      "aka": [
+        "Meet Dre’Quan"
+      ],
       "tags": [
         "Jason only"
       ],
@@ -2615,7 +2896,7 @@
     },
     {
       "id": "company-property",
-      "n": 68,
+      "n": 66,
       "name": "Company Property",
       "chapter": 3,
       "kind": "main",
@@ -2624,22 +2905,22 @@
         "lucia"
       ],
       "summary": "Jason and Lucia meet Brian and help with a weapons shipment.",
-      "giver": "Brian",
+      "giver": "Brian Heder",
       "location": "Vice-Dale County > Hamlet",
       "requirement": "Complete Chapter 3 \"Security Expert\"",
-      "reward": "Outcome determines how many explosives you have available in “Hidden Charges”",
+      "reward": "Outcome determines how many explosives you have available in “Hidden Charges“",
       "objectives": [
-        "Follow Brian",
-        "Drive to the airfield",
-        "Place the weapons crate in the truck",
-        "Pick up a weapons crate",
-        "Escape with Pete",
-        "Escape the area",
-        "Protect the cargo",
-        "Return to the planning room",
-        "Land the plane"
+        "Meet Brian at Skeeter's",
+        "Load the Weapons",
+        "Fight Off the IAA",
+        "Take Off",
+        "Protect the Cargo",
+        "Crash-Land the Plane"
       ],
       "notes": [],
+      "aka": [
+        "Meet Brian"
+      ],
       "arc": "The Cartel Heist",
       "tags": [],
       "sources": [
@@ -2652,11 +2933,12 @@
     },
     {
       "id": "the-missing-link",
-      "n": 69,
+      "n": 67,
       "name": "The Missing Link",
       "chapter": 3,
       "kind": "main",
       "who": [
+        "jason",
         "lucia"
       ],
       "summary": "Lucia meets Andrea, and the trail leads her to a cockfight.",
@@ -2665,26 +2947,18 @@
       "requirement": "Complete Chapter 3 \"Company Property\"",
       "reward": "If picked up during the mission – Monty’s 1992 Pistol weapon",
       "objectives": [
-        "Follow Andrea",
-        "Check in with Andrea",
-        "Follow Andrea",
-        "Enter the room",
-        "Knock out Monty",
-        "Clear a path for Andrea",
-        "Get in the car",
-        "Go to the site",
-        "Go and meet Lucia",
-        "Pick up Monty",
-        "Keep Monty walking",
-        "Knock Monty down",
-        "Lower Monty",
-        "Wait for Monty to answer",
-        "Raise Monty",
-        "Lower Monty",
-        "Wait for Monty to answer",
-        "Deal with Monty"
+        "Meet Andrea in Watson Bay",
+        "Get to Monty",
+        "Knock Out Monty",
+        "Fight Your Way Out",
+        "Drive to Vice City",
+        "Interrogate Monty",
+        "Deal With Monty"
       ],
       "notes": [],
+      "aka": [
+        "Meet Andrea"
+      ],
       "arc": "The Cartel Heist",
       "tags": [
         "Lucia only"
@@ -2699,7 +2973,7 @@
     },
     {
       "id": "safe-word",
-      "n": 70,
+      "n": 68,
       "name": "Safe Word",
       "chapter": 3,
       "kind": "main",
@@ -2708,31 +2982,23 @@
         "lucia"
       ],
       "summary": "Lucia steals a practice safe and learns a new skill.",
-      "giver": "Nicole",
+      "giver": "Nicole Park",
       "location": "Vice City > Stockyard",
       "requirement": "Complete Chapter 3 \"Company Property\"",
-      "reward": "If you complete the safecracking practice at the end of the mission: Gil’s Kalinga .50 Pistol, $1,500",
+      "reward": "$1,500 (inside the practice safe)",
       "objectives": [
-        "Drive to Gil’s mansion",
-        "Find a way into the mansion",
-        "Follow Gil’s assistant",
-        "Go to your mark",
-        "Skim the pool",
-        "Look at Samantha",
-        "Spread lotion on Sasha",
-        "Punch Rodney",
-        "Take punches from Rodney",
-        "Knock out Rodney",
-        "Enter the mansion",
-        "Enter Gil’s office",
-        "Search Gil’s office",
-        "Open the window",
-        "Attach the winch to the safe",
-        "Escape with the safe",
-        "Deliver the safe to Felipe",
-        "Practice on the safe"
+        "Talk to Nicole",
+        "Sneak Onto the Set",
+        "Play Your Part",
+        "Find the Safe",
+        "Pull the Safe Out",
+        "Deliver the Safe to Felipe",
+        "Practice Safecracking"
       ],
       "notes": [],
+      "aka": [
+        "Steal the Practice Safe"
+      ],
       "arc": "The Cartel Heist",
       "tags": [],
       "sources": [
@@ -2745,7 +3011,7 @@
     },
     {
       "id": "cooties",
-      "n": 71,
+      "n": 69,
       "name": "Cooties",
       "chapter": 3,
       "kind": "main",
@@ -2753,16 +3019,20 @@
         "lucia"
       ],
       "summary": "Lucia helps shoot a music video.",
-      "giver": "Dre’Quan",
+      "giver": "Dre'Quan Priest",
       "location": "Vice City > Crosstown",
       "requirement": "Complete Chapter 3 \"Ride or Die\"",
       "reward": "Bae-Luxe’s Bat variant weapon",
       "objectives": [
-        "Shoot the music video",
-        "Escape with DWNPLY’s car",
-        "Drive to the studio"
+        "Meet Dre'Quan in Crosstown",
+        "Shoot the Music Video",
+        "Escape DWNPLY's Crew",
+        "Drop Off the Car"
       ],
       "notes": [],
+      "aka": [
+        "Shoot the Music Video"
+      ],
       "tags": [],
       "sources": [
         "gtabase",
@@ -2773,44 +3043,82 @@
       "detailed": true
     },
     {
-      "id": "bricked-up",
-      "n": 72,
-      "name": "Bricked Up",
+      "id": "south-leonida-real-estate",
+      "n": 70,
+      "name": "South Leonida Real Estate",
       "chapter": 3,
       "kind": "main",
       "who": [
-        "jason",
         "lucia"
       ],
-      "summary": "Jason and Lucia do some work for Boobie.",
-      "giver": "Boobie",
-      "location": "Vice City > Bayside",
-      "requirement": "Complete Chapter 3 \"Hidden Charges\" & all other remaining main missions",
-      "reward": "$3,500 (if you pick up Boobie’s drugs on the way out of the apartment)",
+      "summary": "Lucia meets up with Mia again and has another run-in with the M7 gang.",
+      "giver": "Mia Caminos",
+      "location": "Mariana County > Hamlet",
+      "requirement": "Complete Chapter 3 \"Mami Knows Best\"",
+      "reward": "$2,000 from Mia (sent many in-game days later)",
       "objectives": [
-        "Go to Venture Apartments",
-        "Park away from Venture Apartments",
-        "Ask for Raymond in the lobby",
-        "Escape Venture Apartments",
-        "Help Lucia",
-        "Get in a car",
-        "Pick up Jason",
-        "Lose the cops",
-        "Go to the Jack of Hearts"
+        "Go to the House",
+        "Follow the Kidnappers",
+        "Search the Building",
+        "Show Terro the Properties",
+        "Deal with Viper",
+        "Save Mia"
       ],
       "notes": [],
-      "tags": [],
+      "aka": [
+        "Meet Mia"
+      ],
+      "tags": [
+        "Lucia only"
+      ],
       "sources": [
         "gtabase",
         "powerpyx"
       ],
-      "url": "https://www.gtabase.com/gta-6/missions/bricked-up",
-      "powerpyxUrl": "https://www.powerpyx.com/gta-6-bricked-up-return-to-the-apartment-walkthrough/",
+      "url": "https://www.gtabase.com/gta-6/missions/south-leonida-real-estate",
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-south-leonida-real-estate-meet-mia-walkthrough/",
+      "detailed": true
+    },
+    {
+      "id": "this-is-a-free-call-from",
+      "name": "Pick Up Shayna",
+      "chapter": 3,
+      "kind": "missable",
+      "who": [
+        "lucia"
+      ],
+      "summary": "Someone needs Lucia to pick them up. Time-sensitive and missable.",
+      "giver": "Shayna",
+      "location": "Vice-Dale County > Hamlet",
+      "reward": "Up to about $6,500 in stolen goods and drugs to fence",
+      "objectives": [
+        "Pick Up Shayna",
+        "Drive to Raph’s House",
+        "Deal with the Gang",
+        "Split the Bag"
+      ],
+      "notes": [
+        "This mission is only available for a limited time."
+      ],
+      "aka": [
+        "This is a Free Call From…"
+      ],
+      "tags": [
+        "Lucia only",
+        "Time-sensitive",
+        "Missable"
+      ],
+      "sources": [
+        "gtabase",
+        "powerpyx"
+      ],
+      "url": "https://www.gtabase.com/gta-6/missions/this-is-a-free-call-from",
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/",
       "detailed": true
     },
     {
       "id": "hidden-charges",
-      "n": 73,
+      "n": 71,
       "name": "Hidden Charges",
       "chapter": 3,
       "kind": "main",
@@ -2824,14 +3132,15 @@
       "requirement": "Complete Chapter 3 \"Company Property\" & \"Cooties\"",
       "reward": "Increased time limit in “The Cartel Heist” depending on how many bombs are placed",
       "objectives": [
-        "Get in the van",
-        "Drive to the garage",
-        "Park in the garage",
-        "Plant the charge at one of the cell towers",
-        "Plant the charge at one of the cell towers",
-        "Plant the charge at the cell tower"
+        "Meet Karim at the Planning Room",
+        "Drive to the Garage",
+        "East Cell Tower",
+        "South Cell Tower",
+        "West Cell Tower",
+        "Get Away"
       ],
       "notes": [],
+      "aka": [],
       "arc": "The Cartel Heist",
       "tags": [],
       "sources": [
@@ -2843,8 +3152,44 @@
       "detailed": true
     },
     {
+      "id": "bricked-up",
+      "n": 72,
+      "name": "Bricked Up",
+      "chapter": 3,
+      "kind": "main",
+      "who": [
+        "jason",
+        "lucia"
+      ],
+      "summary": "Jason and Lucia do some work for Boobie.",
+      "giver": "Boobie Ike",
+      "location": "Vice City > Bayside",
+      "requirement": "Complete Chapter 3 \"Hidden Charges\" & all other remaining main missions",
+      "reward": "$3,500 (only if you take Boobie’s bricks on the way out)",
+      "objectives": [
+        "Back at the Apartment",
+        "Go to Venture Apartments",
+        "Ask for Raymond",
+        "Escape the Raid",
+        "Out Through the Window",
+        "Lose the Cops"
+      ],
+      "notes": [],
+      "aka": [
+        "Return to the Apartment"
+      ],
+      "tags": [],
+      "sources": [
+        "gtabase",
+        "powerpyx"
+      ],
+      "url": "https://www.gtabase.com/gta-6/missions/bricked-up",
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-bricked-up-return-to-the-apartment-walkthrough/",
+      "detailed": true
+    },
+    {
       "id": "the-cartel-heist",
-      "n": 74,
+      "n": 73,
       "name": "The Cartel Heist",
       "chapter": 3,
       "kind": "main",
@@ -2853,43 +3198,25 @@
         "lucia"
       ],
       "summary": "The plan is set and it is time to hit the bank.",
-      "giver": "Raul",
+      "giver": "Raul Bautista",
       "location": "Vice City > Stockyard",
       "requirement": "Complete \"Hidden Charges\" and all other Chapter 3 main missions",
-      "reward": "$120,000, Break the Bank trophy/achievement",
+      "reward": "$150,000 (perfect heist) or $100,000",
       "objectives": [
-        "Get in the car",
-        "Drive toward the cell towers",
-        "Park the vehicle",
-        "Go to the bank",
-        "Enter the bank",
-        "Wait for Karim’s signal",
-        "Knock out a security guard",
-        "Enter the elevator",
-        "Intimidate the security guard",
-        "Confront La Polilla Negra Security",
-        "Take the elevator to the roof",
-        "Secure the backup terminal",
-        "Open the vault",
-        "Loot the vault",
-        "Hold off the cops",
-        "Regroup with Raul",
-        "Deal with the SWAT team",
-        "Search the SWAT truck",
-        "Get to the bus",
-        "Help Nicole",
-        "Find a way down to the basement",
-        "Go to the delivery bay",
-        "Leave the bank",
-        "Steal the Brigade",
-        "Escape the area",
-        "Defend the bus",
-        "Push back the helicopter",
-        "Catch up to the bus",
-        "Pull alongside the bus",
-        "Escape on the freeway"
+        "Blow the Cell Towers",
+        "Take the Lobby",
+        "Down to the Vault Floor",
+        "Clear the Building and the Roof",
+        "Crack the Vault",
+        "Perfect Heist or Emergency Escape",
+        "Hold Off the Police (If Felipe Doesn't Show)",
+        "Smoke Out the Street",
+        "Get Nicole Out",
+        "Defend the Bus",
+        "Escape on the Freeway"
       ],
       "notes": [],
+      "aka": [],
       "arc": "The Cartel Heist",
       "tags": [],
       "sources": [
@@ -2902,7 +3229,7 @@
     },
     {
       "id": "ocean-beach",
-      "n": 75,
+      "n": 74,
       "name": "Ocean Beach",
       "chapter": 4,
       "kind": "main",
@@ -2911,18 +3238,32 @@
         "lucia"
       ],
       "summary": "Jason and Lucia set up shop in Ocean Beach.",
-      "objectives": [],
+      "giver": "Jason Duval, Lucia Caminos",
+      "location": "Vice City > Bayside",
+      "requirement": "Complete Chapter 3 \"The Cartel Heist\"",
+      "reward": "Room 701 at Y Hotel",
+      "objectives": [
+        "Leave the Apartment",
+        "Drive to the Y Hotel",
+        "Meet Valentina",
+        "Find Room 701",
+        "Explore the Suite",
+        "Celebrate on the Balcony"
+      ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/ocean-beach",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-ocean-beach-walkthrough/",
+      "detailed": true
     },
     {
       "id": "another-life",
-      "n": 76,
+      "n": 75,
       "name": "Another Life",
       "chapter": 4,
       "kind": "main",
@@ -2930,35 +3271,97 @@
         "lucia"
       ],
       "summary": "Lucia thinks back on her past.",
-      "objectives": [],
+      "giver": "Lucia Caminos",
+      "location": "Vice Beach > Washington Beach",
+      "requirement": "Complete Chapter 4 \"Ocean Beach\"",
+      "reward": "BuckMe Black account ($2,000,000 account limit)",
+      "objectives": [
+        "A Flashback",
+        "Check on Tomas",
+        "Comfort Tomas",
+        "Dance With Tomas"
+      ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/another-life",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-another-life-walkthrough/",
+      "detailed": true
     },
     {
       "id": "pool-day",
-      "n": 77,
       "name": "Pool Day",
       "chapter": 4,
-      "kind": "main",
-      "who": [],
+      "kind": "missable",
+      "who": [
+        "jason",
+        "lucia"
+      ],
       "summary": "Time for a day at the pool.",
-      "objectives": [],
+      "giver": "Jason Duval, Lucia Caminos",
+      "location": "Vice Beach > Washington Beach",
+      "requirement": "Complete Chapter 4 \"Another Life\"",
+      "objectives": [
+        "Join Lucia on the Balcony",
+        "Get Lucia a Cocktail",
+        "Meet Eddie Acosta",
+        "People Watching",
+        "Walk on the Beach"
+      ],
       "notes": [],
-      "tags": [],
+      "aka": [],
+      "tags": [
+        "Missable"
+      ],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/pool-day",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-pool-day-walkthrough/",
+      "detailed": true
+    },
+    {
+      "id": "attend-eddie-acostas-party",
+      "name": "Attend Eddie Acosta's Party",
+      "chapter": 4,
+      "kind": "missable",
+      "who": [
+        "jason",
+        "lucia"
+      ],
+      "summary": "Eddie Acosta is throwing a party, and you're invited.",
+      "giver": "Eddie Acosta",
+      "location": "Vice City > Ocean Beach > Y Hotel",
+      "requirement": "During Chapter 4 main mission \"Pool Day\".",
+      "reward": "None (paying Eddie costs $50,000)",
+      "objectives": [
+        "How You Meet Eddie",
+        "Go to Heathcliff Heights",
+        "Meet Eddie at the Elevator",
+        "After the Rooftop"
+      ],
+      "notes": [],
+      "aka": [],
+      "tags": [
+        "Solo only",
+        "Missable"
+      ],
+      "sources": [
+        "gtabase",
+        "powerpyx"
+      ],
+      "url": "https://www.gtabase.com/gta-6/missions/attend-eddie-acostas-party",
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-attend-eddie-acostas-party-walkthrough/",
+      "detailed": true
     },
     {
       "id": "company-cars",
-      "n": 78,
+      "n": 76,
       "name": "Company Cars",
       "chapter": 4,
       "kind": "main",
@@ -2967,18 +3370,32 @@
         "lucia"
       ],
       "summary": "Jason and Lucia pick up some new wheels.",
-      "objectives": [],
+      "giver": "Santino",
+      "location": "Vice Beach > Washington Beach",
+      "requirement": "Complete Chapter 4 \"Pool Day\"",
+      "reward": "New cars for Jason and Lucia",
+      "objectives": [
+        "Talk to Santino",
+        "Meet the Salesman",
+        "Pick Two Cars",
+        "Race Back to the Y Hotel"
+      ],
       "notes": [],
+      "aka": [
+        "Speak to the Concierge"
+      ],
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/company-cars",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-company-cars-speak-to-the-concierge-walkthrough/",
+      "detailed": true
     },
     {
       "id": "lawyer-up",
-      "n": 79,
+      "n": 77,
       "name": "Lawyer Up",
       "chapter": 4,
       "kind": "main",
@@ -2987,35 +3404,31 @@
         "lucia"
       ],
       "summary": "Jason and Lucia meet a lawyer, Abe Gonzalez.",
-      "objectives": [],
+      "giver": "Valentina",
+      "location": "Vice City > Downtown",
+      "requirement": "Complete Chapter 4 \"Pool Day\"",
+      "objectives": [
+        "Go to Abe's Office",
+        "Meet Sandy",
+        "Meet Abe Gonzalez",
+        "Pay Abe's Fee (Later On)"
+      ],
       "notes": [],
+      "aka": [
+        "Meet Abe Gonzalez"
+      ],
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/lawyer-up",
-      "detailed": false
-    },
-    {
-      "id": "its-a-date",
-      "n": 80,
-      "name": "It's a Date!",
-      "chapter": 4,
-      "kind": "main",
-      "who": [],
-      "summary": "Time for a date night.",
-      "objectives": [],
-      "notes": [],
-      "tags": [],
-      "sources": [
-        "gtabase"
-      ],
-      "url": "https://www.gtabase.com/gta-6/missions/its-a-date",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-lawyer-up-meet-abe-gonzalez-walkthrough/",
+      "detailed": true
     },
     {
       "id": "party-hard",
-      "n": 81,
+      "n": 78,
       "name": "Party Hard",
       "chapter": 4,
       "kind": "main",
@@ -3024,18 +3437,36 @@
         "lucia"
       ],
       "summary": "Jason and Lucia work personal security for a celebrity.",
-      "objectives": [],
+      "giver": "Valentina",
+      "location": "Vice-Dale County > VCIA",
+      "requirement": "Complete Chapter 4 \"Lawyer Up\"",
+      "objectives": [
+        "Pick Up Andrés",
+        "Make a Detour",
+        "Join the Party",
+        "The Attack",
+        "Lucia in the Stairwell",
+        "Chase After Andrés",
+        "Clear the Party Floor",
+        "Board the Helicopter",
+        "Land on the Helipad"
+      ],
       "notes": [],
+      "aka": [
+        "Work Personal Security"
+      ],
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/party-hard",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-party-hard-work-personal-security-walkthrough/",
+      "detailed": true
     },
     {
       "id": "heavy-lifting",
-      "n": 82,
+      "n": 79,
       "name": "Heavy Lifting",
       "chapter": 4,
       "kind": "main",
@@ -3044,35 +3475,64 @@
         "lucia"
       ],
       "summary": "Jason and Lucia have a delivery to make.",
-      "objectives": [],
+      "giver": "Raul Bautista",
+      "location": "Vice City > Crosstown",
+      "requirement": "Complete Chapter 4 \"Lawyer Up\"",
+      "objectives": [
+        "Collect the Hard Drive",
+        "Meet Raul on the Houseboat",
+        "Head to Ajax Gym",
+        "Search Raina's Bag",
+        "Work Out Undercover",
+        "Trap Nate",
+        "Tail the Bodybuilders",
+        "Up to the Roof"
+      ],
       "notes": [],
+      "aka": [
+        "Bring Raul the Hard Drive"
+      ],
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/heavy-lifting",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-heavy-lifting-bring-raul-the-hard-drive-walkthrough/",
+      "detailed": true
     },
     {
-      "id": "pay-abes-fee",
-      "n": 83,
-      "name": "Pay Abe's Fee",
+      "id": "its-a-date",
+      "name": "It's a Date!",
       "chapter": 4,
-      "kind": "main",
-      "who": [],
-      "summary": "Abe's services don't come cheap, so it's time to pay his fee.",
-      "objectives": [],
+      "kind": "optional",
+      "who": [
+        "jason",
+        "lucia"
+      ],
+      "summary": "Time for a date night.",
+      "giver": "Yourself",
+      "location": "Vice City",
+      "requirement": "automatically marked on map immediately after Chapter 4 \"Heavy Lifting (Bring Raul the Hard Drive)\".",
+      "reward": "Relationship increase",
+      "objectives": [
+        "Go to the Courtyard Bar",
+        "Buy a Drink"
+      ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
-      "url": "https://www.gtabase.com/gta-6/missions/pay-abes-fee",
-      "detailed": false
+      "url": "https://www.gtabase.com/gta-6/missions/its-a-date",
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-its-a-date-walkthrough/",
+      "detailed": true
     },
     {
       "id": "photo-shoot",
-      "n": 84,
+      "n": 80,
       "name": "Photo/Shoot",
       "chapter": 4,
       "kind": "main",
@@ -3081,78 +3541,100 @@
         "lucia"
       ],
       "summary": "Jason, Lucia and Dre'Quan shoot a promo.",
-      "objectives": [],
+      "giver": "Dre'Quan Priest",
+      "location": "Vice City > Tequesta",
+      "requirement": "Complete Chapter 4 \"Party Hard\"",
+      "reward": "$6,000",
+      "objectives": [
+        "Meet Dre’Quan in Tequesta",
+        "Photograph the Dimez",
+        "Chase Dre’Quan’s Car",
+        "Rescue Dre’Quan"
+      ],
       "notes": [],
+      "aka": [
+        "Shoot a Promo"
+      ],
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/photo-shoot",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-photoshoot-shoot-a-promo-walkthrough/",
+      "detailed": true
     },
     {
       "id": "bad-driver",
       "name": "Bad Driver!",
       "chapter": 4,
       "kind": "optional",
-      "who": [],
+      "who": [
+        "jason",
+        "lucia"
+      ],
       "summary": "Track down Felipe.",
-      "objectives": [],
-      "notes": [],
+      "giver": "Andrea",
+      "location": "Lummox County > Millport",
+      "reward": "$20,000 (if you kill Felipe)",
+      "objectives": [
+        "Find Felipe",
+        "Chase Felipe",
+        "Deal with Felipe"
+      ],
+      "notes": [
+        "Bad Driver! is missable: if you start Power Play before doing it, the mission is gone for good."
+      ],
+      "aka": [
+        "Find Felipe"
+      ],
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/bad-driver",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-bad-driver-find-felipe-walkthrough/",
+      "detailed": true
     },
     {
       "id": "making-gainz",
-      "n": 85,
+      "n": 81,
       "name": "Making Gainz",
       "chapter": 4,
       "kind": "main",
       "who": [
         "lucia"
       ],
-      "summary": "Raul has a plan, and Lucia gets to know someone new.",
-      "objectives": [],
+      "summary": "Raul has a plan, and Lucia hits the gym to get to know someone new.",
+      "giver": "Raul Bautista",
+      "location": "Vice City > Stockyard",
+      "requirement": "Complete Chapter 4 \"Heavy Lifting\"",
+      "objectives": [
+        "Head to the Planning Room",
+        "Find Nate at Ajax Gym",
+        "Train with Nate",
+        "Get into Shape",
+        "Meet Jason and Raul",
+        "Earn the Crew’s Trust on the Trauma Floor"
+      ],
       "notes": [],
+      "aka": [],
       "arc": "VCIA Takedown",
       "tags": [
         "Lucia only"
       ],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/making-gainz",
-      "detailed": false
-    },
-    {
-      "id": "blood-sweat-and-gear",
-      "n": 86,
-      "name": "Blood Sweat and Gear",
-      "chapter": 4,
-      "kind": "main",
-      "who": [
-        "lucia"
-      ],
-      "summary": "Lucia hits the gym for a workout.",
-      "objectives": [],
-      "notes": [],
-      "arc": "VCIA Takedown",
-      "tags": [
-        "Lucia only"
-      ],
-      "sources": [
-        "gtabase"
-      ],
-      "url": "https://www.gtabase.com/gta-6/missions/blood-sweat-and-gear",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-making-gainz-walkthrough/",
+      "detailed": true
     },
     {
       "id": "watch-it",
-      "n": 87,
+      "n": 82,
       "name": "Watch It",
       "chapter": 4,
       "kind": "main",
@@ -3160,42 +3642,34 @@
         "jason"
       ],
       "summary": "Jason and Dre'Quan meet a club owner.",
-      "objectives": [],
+      "giver": "Dre'Quan Priest",
+      "location": "Vice Beach > Washington Beach (Washington Island)",
+      "requirement": "Complete Chapter 4 \"Making Gainz\"",
+      "objectives": [
+        "Meet Dre’Quan at the Store",
+        "Meet the Crowex Dealer",
+        "Fight Your Way Out",
+        "Pick an Outfit at Nola",
+        "Meet Royce Jones"
+      ],
       "notes": [],
+      "aka": [
+        "Meet Dre’Quan"
+      ],
       "tags": [
         "Jason only"
       ],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/watch-it",
-      "detailed": false
-    },
-    {
-      "id": "call-nate",
-      "n": 88,
-      "name": "Call Nate",
-      "chapter": 4,
-      "kind": "main",
-      "who": [
-        "lucia"
-      ],
-      "summary": "Lucia gives Nate a call.",
-      "objectives": [],
-      "notes": [],
-      "arc": "VCIA Takedown",
-      "tags": [
-        "Lucia only"
-      ],
-      "sources": [
-        "gtabase"
-      ],
-      "url": "https://www.gtabase.com/gta-6/missions/call-nate",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-watch-it-walkthrough/",
+      "detailed": true
     },
     {
       "id": "cash-injections",
-      "n": 89,
+      "n": 83,
       "name": "Cash Injections",
       "chapter": 4,
       "kind": "main",
@@ -3203,21 +3677,35 @@
         "lucia"
       ],
       "summary": "Lucia hangs out with Nate and helps out an associate.",
-      "objectives": [],
+      "giver": "Nate",
+      "location": "Vice Beach > Ocean Beach",
+      "objectives": [
+        "Call Nate",
+        "Help with the Synthol Deal",
+        "Protect Nate",
+        "Chase Nate’s Car",
+        "Take the Car Back",
+        "Get Away"
+      ],
       "notes": [],
+      "aka": [
+        "Hang Out With Nate"
+      ],
       "arc": "VCIA Takedown",
       "tags": [
         "Lucia only"
       ],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/cash-injections",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-cash-injections-hang-out-with-nate-walkthrough/",
+      "detailed": true
     },
     {
       "id": "amateur-hour",
-      "n": 90,
+      "n": 84,
       "name": "Amateur Hour",
       "chapter": 4,
       "kind": "main",
@@ -3225,21 +3713,35 @@
         "lucia"
       ],
       "summary": "Lucia helps Cisco confront a director.",
-      "objectives": [],
+      "giver": "Francisco \"Cisco\" Delgado",
+      "location": "Vice Beach > Washington Beach (Oldby Island)",
+      "reward": "$1,000",
+      "objectives": [
+        "Talk to Francisco",
+        "Change and Go to Cisco’s Car",
+        "Wait for the Coochie Camper",
+        "Stop the Camper",
+        "Get the Money and Drive Back"
+      ],
       "notes": [],
+      "aka": [
+        "Workout"
+      ],
       "arc": "VCIA Takedown",
       "tags": [
         "Lucia only"
       ],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/amateur-hour",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-amateur-hour-walkthrough/",
+      "detailed": true
     },
     {
       "id": "dirty-work",
-      "n": 91,
+      "n": 85,
       "name": "Dirty Work",
       "chapter": 4,
       "kind": "main",
@@ -3248,37 +3750,32 @@
         "lucia"
       ],
       "summary": "Jason and Lucia deal with Raina and make some new inroads.",
-      "objectives": [],
+      "giver": "Andrea",
+      "location": "Vice City > Stockyard",
+      "objectives": [
+        "Meet Andrea",
+        "Go to the Velvet Palm Motel",
+        "Jason’s Appointment",
+        "Take the Photos",
+        "Regroup and Talk to Nate"
+      ],
       "notes": [],
+      "aka": [
+        "Deal with Raina"
+      ],
       "arc": "VCIA Takedown",
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/dirty-work",
-      "detailed": false
-    },
-    {
-      "id": "nate-will-be-in-touch",
-      "n": 92,
-      "name": "Nate Will Be in Touch",
-      "chapter": 4,
-      "kind": "main",
-      "who": [],
-      "summary": "Help out Kordell's crew while you wait to hear from Nate.",
-      "objectives": [],
-      "notes": [],
-      "arc": "VCIA Takedown",
-      "tags": [],
-      "sources": [
-        "gtabase"
-      ],
-      "url": "https://www.gtabase.com/gta-6/missions/nate-will-be-in-touch",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-dirty-work-deal-with-raina-walkthrough/",
+      "detailed": true
     },
     {
       "id": "too-much-baggage",
-      "n": 93,
+      "n": 86,
       "name": "Too Much Baggage",
       "chapter": 4,
       "kind": "main",
@@ -3286,21 +3783,36 @@
         "jason"
       ],
       "summary": "Jason scopes out the airport and does some baggage handling.",
-      "objectives": [],
+      "giver": "Andrea",
+      "location": "Vice-Dale County > VCIA",
+      "requirement": "Complete Chapter 4 \"Making Gainz\"",
+      "objectives": [
+        "Go to the Airport",
+        "Ride with Omar",
+        "Hook Up the Baggage Tug",
+        "Load the Bags",
+        "Plant the Bug",
+        "Take the Job"
+      ],
       "notes": [],
+      "aka": [
+        "Scope Out the Airport"
+      ],
       "arc": "VCIA Takedown",
       "tags": [
         "Jason only"
       ],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/too-much-baggage",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-too-much-baggage-scope-out-the-airport-walkthrough/",
+      "detailed": true
     },
     {
       "id": "adventures-in-babysitting",
-      "n": 94,
+      "n": 87,
       "name": "Adventures in Babysitting",
       "chapter": 4,
       "kind": "main",
@@ -3308,39 +3820,38 @@
         "jason"
       ],
       "summary": "Jason works nightclub security for Andrés.",
-      "objectives": [],
+      "giver": "Andrés de León",
+      "location": "Vice Beach > Starfish Island",
+      "requirement": "Complete Chapter 4 \"Making Gainz\"",
+      "objectives": [
+        "Go to Andrés’ House",
+        "Look After Andrés in the Club",
+        "Party Upstairs",
+        "Find Andrés",
+        "Pick Up the Drugs",
+        "Protect Andrés",
+        "Escape in the Car",
+        "Reach the Helipad",
+        "Defend the Helicopter"
+      ],
       "notes": [],
+      "aka": [
+        "Work Security for Andrés"
+      ],
       "tags": [
         "Jason only"
       ],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/adventures-in-babysitting",
-      "detailed": false
-    },
-    {
-      "id": "rafa",
-      "n": 95,
-      "name": "Rafa",
-      "chapter": 4,
-      "kind": "main",
-      "who": [
-        "jason"
-      ],
-      "summary": "Something comes up involving Rafa.",
-      "objectives": [],
-      "notes": [],
-      "tags": [],
-      "sources": [
-        "gtabase"
-      ],
-      "url": "https://www.gtabase.com/gta-6/missions/rafa",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-adventures-in-babysitting-work-security-for-andres-walkthrough/",
+      "detailed": true
     },
     {
       "id": "fresh-evidence",
-      "n": 96,
+      "n": 88,
       "name": "Fresh Evidence",
       "chapter": 4,
       "kind": "main",
@@ -3348,40 +3859,79 @@
         "jason"
       ],
       "summary": "Jason and Dre'Quan go after some blackmail material.",
-      "objectives": [],
+      "giver": "Dre'Quan Priest",
+      "location": "Vice City > Crosstown",
+      "requirement": "Complete Chapter 4 \"Watch It\" & \"Adventures in Babysitting\"",
+      "reward": "$10,000",
+      "objectives": [
+        "Meet Dre’Quan at Jack of Hearts",
+        "Sneak into Dante’s Mansion",
+        "Grab the Key Card",
+        "Reach the Elevator",
+        "Open the Hidden Room",
+        "Copy the Evidence",
+        "Fight Your Way Out",
+        "Escape by Boat"
+      ],
       "notes": [],
+      "aka": [
+        "Meet Dre’Quan"
+      ],
       "tags": [
         "Jason only"
       ],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/fresh-evidence",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-fresh-evidence-walkthrough/",
+      "detailed": true
     },
     {
       "id": "power-play",
-      "n": 97,
+      "n": 89,
       "name": "Power Play",
       "chapter": 4,
       "kind": "main",
-      "who": [],
+      "who": [
+        "jason",
+        "lucia"
+      ],
       "summary": "Help out Kordell's crew and gather some intel.",
-      "objectives": [],
-      "notes": [],
+      "giver": "Kordell Grant",
+      "location": "Vice City > Salton",
+      "reward": "$40,000",
+      "objectives": [
+        "Meet Kordell",
+        "Sneak into the Building",
+        "Photograph the Heist Plans",
+        "Block the Road",
+        "Cover the Gang",
+        "Escape on Foot",
+        "Steal a Car and Lose the Cops"
+      ],
+      "notes": [
+        "Raul decides they’ll secretly help Kordell’s team, then swoop in and steal the score from under them."
+      ],
+      "aka": [
+        "Help Kordell’s Crew"
+      ],
       "arc": "VCIA Takedown",
       "tags": [
         "Lucia only"
       ],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/power-play",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-power-play-help-kordells-crew-walkthrough/",
+      "detailed": true
     },
     {
       "id": "childs-play",
-      "n": 98,
+      "n": 90,
       "name": "Child's Play",
       "chapter": 4,
       "kind": "main",
@@ -3389,41 +3939,37 @@
         "jason",
         "lucia"
       ],
-      "summary": "Jason and Lucia help out an acquaintance.",
-      "objectives": [],
+      "summary": "Something comes up involving Rafa, and Jason and Lucia step in to help out an acquaintance.",
+      "giver": "Andrés de León",
+      "location": "Vice City > Downtown",
+      "requirement": "Complete Chapter 4 \"Fresh Evidence\"",
+      "reward": "$30,000",
+      "objectives": [
+        "Meet Andrés",
+        "Drive to the Exchange",
+        "Find Rafa",
+        "Rescue Rafa",
+        "Protect Andrés",
+        "Escape with Rafa",
+        "Chase the Kidnappers",
+        "Save Rafa and Deal with Gustavo"
+      ],
       "notes": [],
+      "aka": [
+        "Rescue Rafa from Kidnappers"
+      ],
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/childs-play",
-      "detailed": false
-    },
-    {
-      "id": "this-is-a-free-call-from",
-      "name": "This Is a Free Call From…",
-      "chapter": 4,
-      "kind": "missable",
-      "who": [
-        "lucia"
-      ],
-      "summary": "Someone needs Lucia to pick them up. Time-sensitive and missable.",
-      "objectives": [],
-      "notes": [],
-      "tags": [
-        "Lucia only",
-        "Time-sensitive",
-        "Missable"
-      ],
-      "sources": [
-        "gtabase"
-      ],
-      "url": "https://www.gtabase.com/gta-6/missions/this-is-a-free-call-from",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-childs-play-rescue-rafa-from-kidnappers-walkthrough/",
+      "detailed": true
     },
     {
       "id": "headliners",
-      "n": 99,
+      "n": 91,
       "name": "Headliners",
       "chapter": 4,
       "kind": "main",
@@ -3432,18 +3978,39 @@
         "lucia"
       ],
       "summary": "The Dimez perform at VYB, and Jason and Lucia help with the launch party.",
-      "objectives": [],
+      "giver": "Dre'Quan Priest",
+      "location": "Vice Beach > Washington Beach",
+      "reward": "Up to around $50,000 (based on your choices)",
+      "objectives": [
+        "Meet Dre’Quan",
+        "Test the Lights",
+        "Assign the VIP Tables",
+        "Check on Maleek Rivers",
+        "Check on KD",
+        "Meet Up with Dre’Quan",
+        "Escort Sexyy Red",
+        "Free Up a Table",
+        "Take Down DWNPLY",
+        "Fight the Big Guy",
+        "Disarm DWNPLY",
+        "Watch the Show"
+      ],
       "notes": [],
+      "aka": [
+        "Help With The Launch Party"
+      ],
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/headliners",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-headliners-help-with-the-launch-party-walkthrough/",
+      "detailed": true
     },
     {
       "id": "close-surveillance",
-      "n": 100,
+      "n": 92,
       "name": "Close Surveillance",
       "chapter": 4,
       "kind": "main",
@@ -3451,21 +4018,40 @@
         "jason"
       ],
       "summary": "Jason uses a spy drone to keep an eye on some bodybuilders.",
-      "objectives": [],
+      "giver": "Raul Bautista",
+      "location": "Vice Beach > Ocean Beach",
+      "requirement": "Complete Chapter 4 \"Power Play\"",
+      "objectives": [
+        "Meet Karim",
+        "Find the Bodybuilders at The Calique",
+        "Listen In",
+        "Follow Their Car",
+        "Get into Omar’s Apartment",
+        "Place the Cameras",
+        "Watch the Interrogation",
+        "Get the Drone Out",
+        "The Hard Drive",
+        "Drop Lucia Off"
+      ],
       "notes": [],
+      "aka": [
+        "Spy on the Bodybuilders"
+      ],
       "arc": "VCIA Takedown",
       "tags": [
         "Jason only"
       ],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/close-surveillance",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-close-surveillance-spy-on-the-bodybuilders-walkthrough/",
+      "detailed": true
     },
     {
       "id": "delivery-method",
-      "n": 101,
+      "n": 93,
       "name": "Delivery Method",
       "chapter": 4,
       "kind": "main",
@@ -3473,21 +4059,36 @@
         "jason"
       ],
       "summary": "Jason goes undercover to help Andrea.",
-      "objectives": [],
+      "giver": "Andrea",
+      "location": "Vice City > Crosstown",
+      "requirement": "Complete Chapter 4 \"Power Play\"",
+      "objectives": [
+        "Meet Andrea",
+        "Deliver the Food",
+        "Hack the Reception Computer",
+        "Set Off the Fire Alarm",
+        "Hack the Security Database",
+        "Leave the Airport"
+      ],
       "notes": [],
+      "aka": [
+        "Help Andrea"
+      ],
       "arc": "VCIA Takedown",
       "tags": [
         "Jason only"
       ],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/delivery-method",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-delivery-method-help-andrea-walkthrough/",
+      "detailed": true
     },
     {
       "id": "team-building",
-      "n": 102,
+      "n": 94,
       "name": "Team Building",
       "chapter": 4,
       "kind": "main",
@@ -3495,21 +4096,35 @@
         "lucia"
       ],
       "summary": "Lucia meets Kordell and has to prove herself.",
-      "objectives": [],
+      "giver": "Kordell Grant",
+      "location": "Vice Beach > Washington Beach (Oldby Island)",
+      "requirement": "Complete Chapter 4 \"Power Play\"",
+      "objectives": [
+        "Meet Kordell at Ajax Gym",
+        "Go to the Warehouse",
+        "Win the Cage Fight",
+        "Drive to Riverbank",
+        "Follow Kordell into the Bar"
+      ],
       "notes": [],
+      "aka": [
+        "Meet Kordell"
+      ],
       "arc": "VCIA Takedown",
       "tags": [
         "Lucia only"
       ],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/team-building",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-team-building-meet-kordell-walkthrough/",
+      "detailed": true
     },
     {
       "id": "fully-catered",
-      "n": 103,
+      "n": 95,
       "name": "Fully Catered",
       "chapter": 4,
       "kind": "main",
@@ -3518,37 +4133,31 @@
         "lucia"
       ],
       "summary": "Jason and Lucia steal a catering truck.",
-      "objectives": [],
+      "giver": "Raul Bautista",
+      "location": "Vice-Dale County > VCIA",
+      "requirement": "Complete Chapter 4 \"Power Play\"",
+      "objectives": [
+        "Steal a Plane & Simple Catering Truck",
+        "Deliver the Catering Truck",
+        "Bag the Fake Cash"
+      ],
       "notes": [],
+      "aka": [
+        "Steal a Catering Truck"
+      ],
       "arc": "VCIA Takedown",
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/fully-catered",
-      "detailed": false
-    },
-    {
-      "id": "heist-plans-in-place",
-      "n": 104,
-      "name": "Heist Plans in Place",
-      "chapter": 4,
-      "kind": "main",
-      "who": [],
-      "summary": "Everything is ready for the airport heist.",
-      "objectives": [],
-      "notes": [],
-      "arc": "VCIA Takedown",
-      "tags": [],
-      "sources": [
-        "gtabase"
-      ],
-      "url": "https://www.gtabase.com/gta-6/missions/heist-plans-in-place",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-fully-catered-steal-a-catering-truck-walkthrough/",
+      "detailed": true
     },
     {
       "id": "vcia-takedown",
-      "n": 105,
+      "n": 96,
       "name": "VCIA Takedown",
       "chapter": 4,
       "kind": "main",
@@ -3557,69 +4166,114 @@
         "lucia"
       ],
       "summary": "The airport heist is a go.",
-      "objectives": [],
+      "giver": "Raul Bautista",
+      "location": "Vice City > Stockyard",
+      "requirement": "Complete all VCIA Takedown preparation quests and complete Dre’Quan’s quest \"Headliners\"",
+      "reward": "$250,000",
+      "objectives": [
+        "Follow Nate",
+        "Go to the Cargo Terminal",
+        "Deal with Janice",
+        "Follow the Vault Manager",
+        "Reach the Network Terminal",
+        "Open the Vault",
+        "Hide Omar",
+        "Load the Plane",
+        "Fight Through the Police",
+        "Chase the Plane",
+        "Chase the Truck",
+        "Fight Raina",
+        "Stop the Truck",
+        "Find Raul",
+        "Defend Andrea",
+        "Get in the Van",
+        "Land the Plane"
+      ],
       "notes": [],
+      "aka": [
+        "Start the Airport Heist"
+      ],
       "arc": "VCIA Takedown",
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/vcia-takedown",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-vcia-takedown-walkthrough/",
+      "detailed": true
     },
     {
       "id": "tie-up-loose-ends",
-      "n": 106,
+      "n": 97,
       "name": "Tie Up Loose Ends",
       "chapter": 4,
       "kind": "main",
-      "who": [],
-      "summary": "After the heist, there are still some loose ends to tie up.",
-      "objectives": [],
-      "notes": [],
+      "who": [
+        "jason",
+        "lucia"
+      ],
+      "summary": "After the heist, Jason and Lucia wait to hear from Raul about the hard drive.",
+      "giver": "Raul Bautista",
+      "location": "Anywhere",
+      "requirement": "Complete Chapter 4 \"VCIA Takedown\"",
+      "objectives": [
+        "Wait for Raul",
+        "Answer the Other Call",
+        "While You Wait"
+      ],
+      "notes": [
+        "Tie Up Loose Ends is not missable: it’s a mandatory step of the story and always ends once Sunset begins."
+      ],
+      "aka": [],
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/tie-up-loose-ends",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-tie-up-loose-ends-walkthrough/",
+      "detailed": true
     },
     {
       "id": "thats-where-the-money-is",
       "name": "That's Where the Money Is…",
       "chapter": 4,
       "kind": "optional",
-      "who": [],
-      "summary": "Wait at the café for someone to show up.",
-      "objectives": [],
+      "who": [
+        "jason",
+        "lucia"
+      ],
+      "summary": "Yasmani has a tip about a security van that could lead you straight to a bank vault.",
+      "giver": "Yasmani",
+      "location": "Vice Beach > Ocean Beach",
+      "requirement": "Complete Chapter 4 \"VCIA Takedown\"",
+      "reward": "Around $80,000 in marked bills (if you grab them all)",
+      "objectives": [
+        "Wait at the Café",
+        "Tail the Security Van",
+        "Follow the Guard into the Bank",
+        "Rob the Vault",
+        "Grab the Marked Bills",
+        "Lose the Cops",
+        "Sell the Haul to Yasmani"
+      ],
       "notes": [],
+      "aka": [
+        "Wait at the Cafe"
+      ],
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/thats-where-the-money-is",
-      "detailed": false
-    },
-    {
-      "id": "call-valentina-back",
-      "n": 107,
-      "name": "Call Valentina Back",
-      "chapter": 4,
-      "kind": "main",
-      "who": [],
-      "summary": "Valentina wants to hear back from you.",
-      "objectives": [],
-      "notes": [],
-      "tags": [],
-      "sources": [
-        "gtabase"
-      ],
-      "url": "https://www.gtabase.com/gta-6/missions/call-valentina-back",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/",
+      "detailed": true
     },
     {
       "id": "sunset",
-      "n": 108,
+      "n": 98,
       "name": "Sunset",
       "chapter": 4,
       "kind": "main",
@@ -3628,35 +4282,71 @@
         "lucia"
       ],
       "summary": "Jason and Lucia go looking for answers.",
-      "objectives": [],
+      "giver": "Jason Duval, Lucia Caminos",
+      "location": "Vice Beach > Washington Beach",
+      "requirement": "Complete \"VCIA Takedown\"",
+      "objectives": [
+        "Talk to Valentina",
+        "Call Valentina Back",
+        "Pick Up the Note",
+        "Drive to the Marina",
+        "Look for Raul",
+        "Raul’s Last Words",
+        "Escape with Lucia",
+        "Defend the Boat",
+        "Give Them the Slip"
+      ],
       "notes": [],
+      "aka": [
+        "Stop by the Front Desk"
+      ],
+      "ponr": "Starting it moves the story into Chapter 5. Finish any side activities you want first.",
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/sunset",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-sunset-stop-by-the-front-desk-walkthrough/",
+      "detailed": true
     },
     {
-      "id": "chapter-4-finale",
-      "n": 109,
+      "id": "starting-from-zero",
+      "n": 99,
       "name": "Starting From Zero",
       "chapter": 4,
       "kind": "main",
-      "who": [],
+      "who": [
+        "jason",
+        "lucia"
+      ],
       "summary": "The final mission of Chapter 4.",
-      "objectives": [],
+      "giver": "Jason Duval, Lucia Caminos",
+      "location": "Vice City > Southside",
+      "requirement": "Complete Chapter 4 \"Sunset\"",
+      "reward": "Top of the World, Ma trophy/achievement",
+      "objectives": [
+        "Go to the Aqua Stadium",
+        "Find Andrea",
+        "Go to Big House Storage Inc",
+        "Meet Mattia’s Contact",
+        "The Penthouse Test",
+        "Follow Giorgio and Dardan"
+      ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
-      "url": "https://www.gtabase.com/gta-6/missions/chapter-4-finale",
-      "detailed": false
+      "url": "https://www.gtabase.com/gta-6/missions/starting-from-zero",
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-starting-from-zero-walkthrough/",
+      "detailed": true
     },
     {
       "id": "bird-in-the-hand",
-      "n": 110,
+      "n": 100,
       "name": "Bird in the Hand",
       "chapter": 5,
       "kind": "main",
@@ -3665,137 +4355,236 @@
         "lucia"
       ],
       "summary": "Jason and Lucia boost a new ride.",
-      "objectives": [],
+      "giver": "Giorgio Gallo",
+      "location": "Vice City > Tequesta Retreat",
+      "requirement": "Complete Chapter 4 \"Starting from Zero\"",
+      "objectives": [
+        "Get Changed and Meet Giorgio",
+        "Scope Out the Coast Guard Base",
+        "Fly to the Bridge and Meet Kevin",
+        "Get on the Boat",
+        "Sneak into the Base",
+        "Go to the Hangar",
+        "Get to the Roof Hatch",
+        "Open the Hangar Doors",
+        "Hold Off the Military",
+        "Defend the Helicopter"
+      ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/bird-in-the-hand",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-bird-in-the-hand-walkthrough/",
+      "detailed": true
     },
     {
       "id": "taking-liberties",
-      "n": 111,
+      "n": 101,
       "name": "Taking Liberties",
       "chapter": 5,
       "kind": "main",
-      "who": [],
+      "who": [
+        "jason",
+        "lucia"
+      ],
       "summary": "A new plan comes together.",
-      "objectives": [],
+      "giver": "Giorgio Gallo",
+      "location": "Vice City > Tequesta Retreat",
+      "requirement": "Complete Chapter 5 \"Bird in the Hand\"",
+      "objectives": [
+        "Meet with Giorgio",
+        "Follow Giorgio to His Office"
+      ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/taking-liberties",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-taking-liberties-walkthrough/",
+      "detailed": true
     },
     {
       "id": "vc-baby",
-      "n": 112,
+      "n": 102,
       "name": "VC Baby",
       "chapter": 5,
       "kind": "main",
-      "who": [],
+      "who": [
+        "jason",
+        "lucia"
+      ],
       "summary": "Mattia gets in touch and asks for help.",
-      "objectives": [],
+      "giver": "Mattia Tauro",
+      "location": "Vice City > Tequesta Retreat",
+      "requirement": "Complete Chapter 5 \"Taking Liberties\"",
+      "objectives": [
+        "Follow Mattia",
+        "Steal the Key Fob",
+        "Find a Car",
+        "Get Mattia to the Hospital",
+        "Follow Mattia"
+      ],
       "notes": [],
+      "aka": [
+        "Talk to Mattia"
+      ],
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/vc-baby",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-vc-baby-talk-to-mattia-walkthrough/",
+      "detailed": true
     },
     {
       "id": "doggie-bag",
-      "n": 113,
+      "n": 103,
       "name": "Doggie Bag",
       "chapter": 5,
       "kind": "main",
-      "who": [],
+      "who": [
+        "jason",
+        "lucia"
+      ],
       "summary": "Meet Vinny and go hunting for some contraband.",
-      "objectives": [],
+      "giver": "Vinny Capsik",
+      "location": "Vice City > Tequesta Retreat",
+      "requirement": "Complete Chapter 5 \"Taking Liberties\"",
+      "objectives": [
+        "Board the Ship",
+        "Take the Elevator to the Top Deck",
+        "Find Rocco",
+        "Give Rocco the Drugged Biscuit",
+        "Get to the Landing Zone"
+      ],
       "notes": [],
+      "aka": [
+        "Meet Vinny"
+      ],
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/doggie-bag",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-doggie-bag-meet-vinny-walkthrough/",
+      "detailed": true
     },
     {
       "id": "operation-savage-glory",
-      "n": 114,
+      "n": 104,
       "name": "Operation Savage Glory",
       "chapter": 5,
       "kind": "main",
-      "who": [],
+      "who": [
+        "jason",
+        "lucia"
+      ],
       "summary": "A valuable shipment needs to be recovered.",
-      "objectives": [],
+      "giver": "Vinny Capsik",
+      "location": "Vice City > Tequesta Retreat",
+      "requirement": "Complete Chapter 5 \"Doggie Bag\" & \"VC Baby\"",
+      "reward": "$50,000",
+      "objectives": [
+        "Meet Up with Vinny",
+        "Rig the Bridge Pier",
+        "Clear the Cargo Ship",
+        "Follow Rocco",
+        "Plant the Rest of the Explosives",
+        "Get Off the Ship",
+        "Raise the Bridge",
+        "Dive to the Coast Guard",
+        "Sneak into the Coast Guard Offices",
+        "Cover the Team from the Air",
+        "Defend the Cargo",
+        "Attach the Winch",
+        "Defend the Helicopter",
+        "Leave the Penthouse"
+      ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/operation-savage-glory",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-operation-savage-glory-walkthrough/",
+      "detailed": true
     },
     {
       "id": "honest-abe",
-      "n": 115,
+      "n": 105,
       "name": "Honest Abe",
       "chapter": 5,
       "kind": "main",
-      "who": [],
+      "who": [
+        "jason",
+        "lucia"
+      ],
       "summary": "Time to negotiate a deal with Abe.",
-      "objectives": [],
+      "giver": "Abe Gonzalez",
+      "location": "Vice City > Tequesta Retreat",
+      "requirement": "Complete Chapter 5 \"Operation Savage Glory\"",
+      "objectives": [
+        "Meet Abe in His Office"
+      ],
       "notes": [],
+      "aka": [
+        "Negotiate a Deal with Abe"
+      ],
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/honest-abe",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-honest-abe-negotiate-a-deal-with-abe-walkthrough/",
+      "detailed": true
     },
     {
       "id": "unfinished-business",
-      "n": 116,
+      "n": 106,
       "name": "Unfinished Business",
       "chapter": 5,
       "kind": "main",
-      "who": [],
-      "summary": "There's still some unfinished business to take care of.",
-      "objectives": [],
+      "who": [
+        "jason",
+        "lucia"
+      ],
+      "summary": "The hard drive deal is almost done: tie up loose ends or move ahead with Abe’s offer.",
+      "giver": "Abe Gonzalez",
+      "location": "Vice City > Lucretia Law Firm (Abe Gonzalez)",
+      "requirement": "Finished Chapter 5 \"Honest Abe (Negotiate a Deal with Abe)\"",
+      "objectives": [
+        "Tie Up Loose Ends or Take Abe’s Offer",
+        "Meet with Abe",
+        "Head Back to the Penthouse",
+        "Watch the Cutscene with Giorgio"
+      ],
       "notes": [],
+      "aka": [],
+      "ponr": "Right before Abe's office the game asks if you are ready to finish the story: choose Postpone to keep free-roaming. Once you sign his deal there is no going back, so make a manual save in a spare slot first.",
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/unfinished-business",
-      "detailed": false
-    },
-    {
-      "id": "pay-abes-fee-chapter-5",
-      "n": 117,
-      "name": "Pay Abe's Fee",
-      "chapter": 5,
-      "kind": "main",
-      "who": [],
-      "summary": "Abe's help comes at a price once again.",
-      "objectives": [],
-      "notes": [],
-      "tags": [],
-      "sources": [
-        "gtabase"
-      ],
-      "url": "https://www.gtabase.com/gta-6/missions/pay-abes-fee-chapter-5",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough/",
+      "detailed": true
     },
     {
       "id": "protective-custody",
-      "n": 118,
+      "n": 107,
       "name": "Protective Custody",
       "chapter": 5,
       "kind": "main",
@@ -3803,37 +4592,85 @@
         "jason",
         "lucia"
       ],
-      "summary": "Jason and Lucia work together and meet with Abe.",
-      "objectives": [],
+      "summary": "The couple work together.",
+      "giver": "Giorgio Gallo",
+      "location": "Vice City > Downtown",
+      "objectives": [
+        "Before You Start",
+        "Sink the 8-Ball",
+        "Make the Drop",
+        "Escape the Ambush",
+        "Ride to the Precinct",
+        "Escape the Precinct",
+        "Defend the Precinct",
+        "Reach the Warehouse",
+        "Get to Jason",
+        "Take Out Méndez’s Task Force",
+        "Deal with Méndez",
+        "Ending 1: Méndez’s DealBad",
+        "Endings 2, 3 and 4: The Tower"
+      ],
       "notes": [],
+      "aka": [
+        "Meet with Abe"
+      ],
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/protective-custody",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-protective-custody-walkthrough/",
+      "detailed": true
     },
     {
       "id": "the-end-of-the-road",
-      "n": 119,
+      "n": 108,
       "name": "The End of the Road",
       "chapter": 5,
       "kind": "main",
-      "who": [],
+      "who": [
+        "jason",
+        "lucia"
+      ],
       "summary": "The final mission of the GTA 6 story.",
-      "objectives": [],
+      "giver": "Jason/Lucia",
+      "location": "Mariana County > Key Lento",
+      "requirement": "Complete Chapter 5 \"Protective Custody\"",
+      "reward": "100% Checklist unlocked + You Gott Know When to Get Off trophy/achievement",
+      "objectives": [
+        "Gear Up at Brian’s Marina",
+        "Hit the High-Rise",
+        "Attack the Penthouse",
+        "Reach Giorgio’s Office",
+        "Cover Jason",
+        "Retrieve the Hard Drive",
+        "Jump from the Crane",
+        "Rescue Lucia",
+        "Find a Way Out",
+        "Evade the Helicopter",
+        "Make for the Airfield",
+        "The Bridge",
+        "All 8 Endings Explained",
+        "After the Credits"
+      ],
       "notes": [],
+      "aka": [],
       "tags": [],
       "sources": [
-        "gtabase"
+        "gtabase",
+        "powerpyx"
       ],
       "url": "https://www.gtabase.com/gta-6/missions/the-end-of-the-road",
-      "detailed": false
+      "powerpyxUrl": "https://www.powerpyx.com/gta-6-the-end-of-the-road-walkthrough/",
+      "detailed": true
     }
   ],
   "discrepancies": [
-    "Story length: GTABase says about 50 to 80 hours, PowerPyx says 60 to 80.",
-    "Mission count: GTABase lists 122 story entries (119 main missions plus a few short story tasks); other outlets count around 91 to 93 main missions. This guide numbers the 119 main missions in GTABase order. Missions can show up in a slightly different order in your game.",
-    "Last chapter: the PowerPyx roadmap says both Top Of The World, Ma and You Gotta Know When to Get Off unlock with Starting From Zero in Chapter 4, but its own walkthrough (and GTABase) has a Chapter 5 that ends with The End of the Road. The trophy list says Complete Chapter 4 and Complete the final mission, so this guide ties the second one to the last mission of Chapter 5."
+    "Story length: GTABase says about 50 to 80 hours, PowerPyx says 60 to 80 and Polygon \"well over 50\".",
+    "Mission count: GTABase says 109 main missions and 26 optional ones, but its own list shows 108 numbered and 27 optional (its numbering skips #76). The game's Story Recap, which Polygon follows, lists 93 and leaves out short story tasks such as Play Nurse and Send Money to Lorena. This guide lists all 108 main entries from GTABase, numbered in order, so its numbers do not match GTABase's own.",
+    "Order: the game is not linear and the sources order the first three chapters differently. South Leonida Real Estate, for example, is 6th in Polygon's Story Recap list but near the end of Chapter 3 in GTABase and IGN. This guide follows GTABase, except in Chapters 4 and 5, where IGN and Polygon agree on another order: Too Much Baggage comes after Dirty Work, and VC Baby before Doggie Bag.",
+    "Names: a mission can show a different label on the map than its name once you start it, and some names changed after launch. GTABase now calls Painkiller Supplier \"Got Pills?\", Take Care of Jason \"Play Nurse\" and Steal the Zorrusso for Randy \"Clonin' Keys, Makin' Gs\". Each mission lists its other names, and the search finds them.",
+    "PowerPyx still lists some Chapter 4 and 5 missions that GTABase, IGN and Polygon do not (Call Nate, Nate Will Be in Touch, Heist Plans in Place, Rafa's Kidnapping, Call Valentina Back, Pay Abe's Fee). IGN also lists Blood Sweat and Gear after Making Gainz; GTABase and Polygon do not. Unfinished Business (Chapter 5) is in GTABase and PowerPyx only, and Honest Abe is missing from Polygon's list."
   ]
 }
